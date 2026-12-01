@@ -1,314 +1,314 @@
 {
   "source": "U.S. Energy Information Administration: State Electricity Profiles (annual) and Electric Power Monthly Table 5.6.A",
   "units": "cents per kilowatt-hour",
-  "latest_month": "August 2026",
-  "subtitle": "by State, August 2026 and 2025 (Cents per Kilowatthour)",
+  "latest_month": "September 2026",
+  "subtitle": "by State, September 2026 and 2025 (Cents per Kilowatthour)",
   "latest": {
     "CT": {
-      "residential": 24.51,
-      "residential_prev": 30.17,
-      "total": 21.62,
-      "total_prev": 26.42
+      "residential": 27.09,
+      "residential_prev": 30.41,
+      "total": 22.9,
+      "total_prev": 25.06
     },
     "ME": {
-      "residential": 32.11,
-      "residential_prev": 28.14,
-      "total": 24.21,
-      "total_prev": 22.89
+      "residential": 31.29,
+      "residential_prev": 27.88,
+      "total": 22.84,
+      "total_prev": 22.3
     },
     "MA": {
-      "residential": 30.48,
-      "residential_prev": 30.55,
-      "total": 26.42,
-      "total_prev": 25.76
+      "residential": 30.97,
+      "residential_prev": 30.31,
+      "total": 26.07,
+      "total_prev": 24.65
     },
     "NH": {
-      "residential": 27.64,
-      "residential_prev": 24.44,
-      "total": 23.45,
-      "total_prev": 21.79
+      "residential": 29.17,
+      "residential_prev": 27.74,
+      "total": 23.66,
+      "total_prev": 22.68
     },
     "RI": {
-      "residential": 28.18,
-      "residential_prev": 26.53,
-      "total": 25.34,
-      "total_prev": 23.95
+      "residential": 29.93,
+      "residential_prev": 28.33,
+      "total": 25.69,
+      "total_prev": 24.44
     },
     "VT": {
-      "residential": 23.84,
-      "residential_prev": 22.1,
-      "total": 20.01,
-      "total_prev": 18.64
+      "residential": 24.83,
+      "residential_prev": 23.79,
+      "total": 20.6,
+      "total_prev": 19.59
     },
     "NJ": {
-      "residential": 24.61,
-      "residential_prev": 24.7,
-      "total": 21.29,
-      "total_prev": 21.01
+      "residential": 24.64,
+      "residential_prev": 23.32,
+      "total": 20.22,
+      "total_prev": 19.32
     },
     "NY": {
-      "residential": 28.65,
-      "residential_prev": 26.64,
-      "total": 24.6,
-      "total_prev": 22.76
+      "residential": 28.42,
+      "residential_prev": 27.28,
+      "total": 23.34,
+      "total_prev": 22.65
     },
     "PA": {
-      "residential": 21.77,
-      "residential_prev": 19.93,
-      "total": 15.99,
-      "total_prev": 14.62
+      "residential": 22.2,
+      "residential_prev": 20.43,
+      "total": 15.65,
+      "total_prev": 14.08
     },
     "IL": {
-      "residential": 19.32,
-      "residential_prev": 18.03,
-      "total": 15.44,
-      "total_prev": 14.31
+      "residential": 19.14,
+      "residential_prev": 19.01,
+      "total": 15.52,
+      "total_prev": 14.32
     },
     "IN": {
-      "residential": 17.02,
-      "residential_prev": 16.21,
-      "total": 12.96,
-      "total_prev": 12.75
+      "residential": 17.05,
+      "residential_prev": 16.99,
+      "total": 13.25,
+      "total_prev": 12.72
     },
     "MI": {
-      "residential": 22.99,
-      "residential_prev": 20.73,
-      "total": 16.71,
-      "total_prev": 15.23
+      "residential": 23.17,
+      "residential_prev": 21.22,
+      "total": 16.19,
+      "total_prev": 14.7
     },
     "OH": {
-      "residential": 19.38,
-      "residential_prev": 17.55,
-      "total": 13.93,
-      "total_prev": 12.67
+      "residential": 19.09,
+      "residential_prev": 17.53,
+      "total": 13.96,
+      "total_prev": 12.54
     },
     "WI": {
-      "residential": 19.41,
-      "residential_prev": 18.44,
-      "total": 14.78,
-      "total_prev": 13.87
+      "residential": 19.42,
+      "residential_prev": 18.63,
+      "total": 14.27,
+      "total_prev": 13.59
     },
     "IA": {
-      "residential": 17.06,
-      "residential_prev": 15.48,
-      "total": 12.07,
-      "total_prev": 11.59
+      "residential": 14.99,
+      "residential_prev": 14.67,
+      "total": 10.99,
+      "total_prev": 10.81
     },
     "KS": {
-      "residential": 15.47,
-      "residential_prev": 14.65,
-      "total": 12.63,
-      "total_prev": 11.96
+      "residential": 15.83,
+      "residential_prev": 15.06,
+      "total": 12.54,
+      "total_prev": 11.89
     },
     "MN": {
-      "residential": 17.2,
-      "residential_prev": 16.89,
-      "total": 13.75,
-      "total_prev": 13.42
+      "residential": 17.37,
+      "residential_prev": 17.07,
+      "total": 13.57,
+      "total_prev": 13.51
     },
     "MO": {
-      "residential": 16.02,
-      "residential_prev": 15.32,
-      "total": 13.85,
+      "residential": 16.01,
+      "residential_prev": 15.62,
+      "total": 13.82,
       "total_prev": 13.29
     },
     "NE": {
-      "residential": 13.54,
-      "residential_prev": 12.8,
-      "total": 10.49,
-      "total_prev": 10
+      "residential": 13.87,
+      "residential_prev": 13.46,
+      "total": 10.11,
+      "total_prev": 9.94
     },
     "ND": {
-      "residential": 13.31,
-      "residential_prev": 12.97,
-      "total": 8.91,
-      "total_prev": 8.38
+      "residential": 14.29,
+      "residential_prev": 13.65,
+      "total": 8.93,
+      "total_prev": 8.56
     },
     "SD": {
-      "residential": 15.15,
-      "residential_prev": 13.9,
-      "total": 12.42,
-      "total_prev": 11.38
+      "residential": 16.31,
+      "residential_prev": 14.68,
+      "total": 13.02,
+      "total_prev": 11.79
     },
     "DE": {
-      "residential": 18.7,
-      "residential_prev": 16.85,
-      "total": 15.82,
-      "total_prev": 14.22
+      "residential": 18.89,
+      "residential_prev": 18.14,
+      "total": 15.6,
+      "total_prev": 13.9
     },
     "DC": {
-      "residential": 25.98,
-      "residential_prev": 23.18,
-      "total": 23.66,
-      "total_prev": 20.75
+      "residential": 25.82,
+      "residential_prev": 23.64,
+      "total": 23.29,
+      "total_prev": 19.92
     },
     "FL": {
-      "residential": 14.99,
-      "residential_prev": 15.33,
-      "total": 13.3,
-      "total_prev": 13.54
+      "residential": 14.74,
+      "residential_prev": 15.77,
+      "total": 13.12,
+      "total_prev": 13.79
     },
     "GA": {
-      "residential": 15.9,
-      "residential_prev": 15.55,
-      "total": 14.6,
-      "total_prev": 12.45
+      "residential": 16.27,
+      "residential_prev": 15.28,
+      "total": 13.29,
+      "total_prev": 12.08
     },
     "MD": {
-      "residential": 21.4,
-      "residential_prev": 19.89,
-      "total": 18.78,
-      "total_prev": 17.06
+      "residential": 21.54,
+      "residential_prev": 21.1,
+      "total": 18.75,
+      "total_prev": 17.58
     },
     "NC": {
-      "residential": 14.95,
-      "residential_prev": 14.59,
-      "total": 12.34,
-      "total_prev": 11.7
+      "residential": 15.41,
+      "residential_prev": 15.08,
+      "total": 12.59,
+      "total_prev": 11.88
     },
     "SC": {
-      "residential": 15.76,
-      "residential_prev": 15.16,
-      "total": 12.46,
-      "total_prev": 11.66
-    },
-    "VA": {
-      "residential": 17.64,
-      "residential_prev": 15.85,
-      "total": 13.15,
-      "total_prev": 11.54
-    },
-    "WV": {
-      "residential": 16.31,
-      "residential_prev": 15.62,
-      "total": 11.74,
-      "total_prev": 11.46
-    },
-    "AL": {
-      "residential": 16.33,
-      "residential_prev": 16.26,
-      "total": 13.27,
-      "total_prev": 12.87
-    },
-    "KY": {
-      "residential": 13.8,
-      "residential_prev": 13.1,
-      "total": 11.14,
-      "total_prev": 10.65
-    },
-    "MS": {
-      "residential": 14.43,
-      "residential_prev": 13.61,
-      "total": 12.14,
+      "residential": 16.5,
+      "residential_prev": 15.51,
+      "total": 12.75,
       "total_prev": 11.6
     },
+    "VA": {
+      "residential": 17.74,
+      "residential_prev": 16.61,
+      "total": 13.16,
+      "total_prev": 12.01
+    },
+    "WV": {
+      "residential": 16.23,
+      "residential_prev": 16.11,
+      "total": 11.47,
+      "total_prev": 11.09
+    },
+    "AL": {
+      "residential": 16.64,
+      "residential_prev": 16.4,
+      "total": 13.27,
+      "total_prev": 12.81
+    },
+    "KY": {
+      "residential": 13.54,
+      "residential_prev": 13.4,
+      "total": 10.97,
+      "total_prev": 10.43
+    },
+    "MS": {
+      "residential": 14.47,
+      "residential_prev": 13.96,
+      "total": 12.05,
+      "total_prev": 11.73
+    },
     "TN": {
-      "residential": 13.42,
-      "residential_prev": 13.09,
-      "total": 11.93,
-      "total_prev": 11.7
+      "residential": 13.29,
+      "residential_prev": 13.3,
+      "total": 11.86,
+      "total_prev": 11.61
     },
     "AR": {
-      "residential": 14.37,
-      "residential_prev": 13.33,
+      "residential": 14.54,
+      "residential_prev": 13.82,
       "total": 11.33,
-      "total_prev": 10.46
+      "total_prev": 10.45
     },
     "LA": {
-      "residential": 12.87,
-      "residential_prev": 12.55,
-      "total": 9.86,
-      "total_prev": 9.73
+      "residential": 13.33,
+      "residential_prev": 12.33,
+      "total": 10.33,
+      "total_prev": 9.36
     },
     "OK": {
-      "residential": 14.82,
-      "residential_prev": 14.42,
-      "total": 11.81,
-      "total_prev": 10.65
+      "residential": 15.22,
+      "residential_prev": 14.89,
+      "total": 11.96,
+      "total_prev": 10.64
     },
     "TX": {
       "residential": 15.91,
-      "residential_prev": 15.4,
-      "total": 11.23,
-      "total_prev": 10.42
+      "residential_prev": 15.77,
+      "total": 11,
+      "total_prev": 10.38
     },
     "AZ": {
-      "residential": 15.05,
-      "residential_prev": 15.09,
-      "total": 13.63,
-      "total_prev": 13.54
+      "residential": 14.92,
+      "residential_prev": 15.26,
+      "total": 12.78,
+      "total_prev": 13.19
     },
     "CO": {
-      "residential": 17.17,
-      "residential_prev": 16.21,
-      "total": 14.36,
-      "total_prev": 13.48
+      "residential": 17.88,
+      "residential_prev": 16.49,
+      "total": 14.54,
+      "total_prev": 13.35
     },
     "ID": {
-      "residential": 13.37,
-      "residential_prev": 12.08,
-      "total": 11.09,
-      "total_prev": 9.87
+      "residential": 14.39,
+      "residential_prev": 12.5,
+      "total": 10.96,
+      "total_prev": 10.35
     },
     "MT": {
-      "residential": 15.57,
-      "residential_prev": 14.29,
-      "total": 12.55,
-      "total_prev": 11.59
+      "residential": 15.69,
+      "residential_prev": 14.64,
+      "total": 12.41,
+      "total_prev": 11.73
     },
     "NV": {
-      "residential": 12.72,
-      "residential_prev": 12.54,
-      "total": 11.21,
-      "total_prev": 11.03
+      "residential": 13.25,
+      "residential_prev": 13.28,
+      "total": 11.18,
+      "total_prev": 11.28
     },
     "NM": {
-      "residential": 16.51,
-      "residential_prev": 15.98,
-      "total": 10.08,
-      "total_prev": 10.66
+      "residential": 16.96,
+      "residential_prev": 16.26,
+      "total": 10.55,
+      "total_prev": 10.22
     },
     "UT": {
-      "residential": 13.31,
-      "residential_prev": 13.62,
-      "total": 11.17,
-      "total_prev": 11.57
+      "residential": 13.41,
+      "residential_prev": 14.03,
+      "total": 11.13,
+      "total_prev": 11.87
     },
     "WY": {
-      "residential": 14.43,
-      "residential_prev": 14.33,
-      "total": 10.21,
-      "total_prev": 9.9
+      "residential": 14.96,
+      "residential_prev": 14.97,
+      "total": 9.73,
+      "total_prev": 9.85
     },
     "CA": {
-      "residential": 29.75,
-      "residential_prev": 30.92,
-      "total": 29.02,
-      "total_prev": 28.88
+      "residential": 30.86,
+      "residential_prev": 31.89,
+      "total": 29.51,
+      "total_prev": 29.87
     },
     "OR": {
-      "residential": 15.92,
-      "residential_prev": 15.85,
-      "total": 11.78,
-      "total_prev": 11.39
+      "residential": 15.73,
+      "residential_prev": 16.04,
+      "total": 10.82,
+      "total_prev": 11.27
     },
     "WA": {
-      "residential": 14.63,
-      "residential_prev": 13.65,
-      "total": 11.97,
-      "total_prev": 11.17
+      "residential": 15,
+      "residential_prev": 13.8,
+      "total": 11.99,
+      "total_prev": 11.27
     },
     "AK": {
-      "residential": 29.41,
-      "residential_prev": 27.79,
-      "total": 25.32,
-      "total_prev": 23.88
+      "residential": 28,
+      "residential_prev": 27.22,
+      "total": 23.73,
+      "total_prev": 23.44
     },
     "HI": {
-      "residential": 47.18,
-      "residential_prev": 38.53,
-      "total": 43.04,
-      "total_prev": 34.28
+      "residential": 48.31,
+      "residential_prev": 39.53,
+      "total": 44.47,
+      "total_prev": 34.64
     }
   },
   "history": {

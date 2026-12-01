@@ -12,16 +12,16 @@
     "QUALCOMM Incorporated"
   ],
   "revenue": {
-    "amount_usd": 44284000000,
-    "period": "FY2025 (ended 2025-09-28)",
-    "as_of": "2025-09-28",
+    "amount_usd": 43120000000,
+    "period": "FY2026 (ended 2026-09-27)",
+    "as_of": "2026-09-27",
     "estimate": false,
     "source": {
-      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/",
       "publisher": "SEC EDGAR (XBRL)",
-      "date": "2025-11-05",
+      "date": "2026-11-04",
       "kind": "sec_filing",
-      "quote": "us-gaap:Revenues = 44,284,000,000 USD for 2024-09-30 to 2025-09-28 (10-K, accession 0000804328-25-000085)."
+      "quote": "us-gaap:Revenues = 43,120,000,000 USD for 2025-09-29 to 2026-09-27 (10-K, accession 0000804328-26-000128)."
     }
   },
   "description": "Designs smartphone processors and modems, and since 2025 data-center AI inference chips (AI200/AI250).",

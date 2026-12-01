@@ -257,5 +257,15 @@
  "652 E Hyperscale Way, Eagle Mountain, UT 84013": {
   "lat": 40.2688855,
   "lon": -112.0342942
+ },
+ "1414 Farm to Market Rd 54, Abernathy, TX 79311": null,
+ "Abernathy, TX": {
+  "lat": 33.8323812,
+  "lon": -101.8430151
+ },
+ "PM7P+P3, St. Francisville, LA 70775": null,
+ "St. Francisville, LA": {
+  "lat": 30.7807244,
+  "lon": -91.3763353
  }
 }

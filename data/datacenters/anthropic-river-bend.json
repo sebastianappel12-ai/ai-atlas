@@ -1,0 +1,57 @@
+{
+  "id": "anthropic-river-bend",
+  "name": "Anthropic River Bend",
+  "owner": "anthropic",
+  "tenants": [],
+  "location": {
+    "lat": 30.7807,
+    "lon": -91.3763,
+    "city": "St. Francisville"
+  },
+  "state": "LA",
+  "power_mw_now": 0,
+  "power_mw_planned": 330,
+  "status": "under_construction",
+  "est_chips": {
+    "count": 341587,
+    "type": "H100-equivalents",
+    "estimate": true
+  },
+  "est_cost_usd": 9281090000,
+  "grid_region": "MISO",
+  "power_deal_ids": [],
+  "timeline": [
+    {
+      "date": "2025-09-01",
+      "event": "Land clearing begins. This is based on Sentinel-2 imagery."
+    },
+    {
+      "date": "2026-04-01",
+      "event": "Building 1 construction begins. This is based on Sentinel-2 imagery."
+    },
+    {
+      "date": "2026-10-09",
+      "event": "Building 1 construction appears well underway, with roughly 90% of the roof in place. Construction of the power substations to the north also appears well underway, but neither seem finished yet. This is based on high-resolution satellite…"
+    },
+    {
+      "date": "2027-09-30",
+      "event": "Building 1 is projected to be partly operational, with the first of its four interior data halls online. This is based on Hut 8's target of the second quarter of 2027 for \"delivery\" of the first data hall (Asianet Newsable). We add 3…"
+    },
+    {
+      "date": "2027-12-31",
+      "event": "Building 1 is projected to be operational at full capacity. This is based on Hut 8 briefly mentioning in a press release that they plan to bring the remaining data halls online throughout the year of 2027 (Jacobs). We model it as…"
+    }
+  ],
+  "epoch_id": "Anthropic River Bend",
+  "sources": [
+    {
+      "url": "https://epoch.ai/data/data-centers",
+      "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
+      "date": "2026-12-01",
+      "kind": "dataset",
+      "quote": "Anthropic River Bend: current power 0 MW; owner AI XPV Platform."
+    }
+  ],
+  "last_checked": "2026-12-01",
+  "explain": "Anthropic River Bend is an under-construction AI data center in St. Francisville, LA, owned by anthropic. Epoch AI estimates it draws 0 MW today and 330 MW when finished."
+}

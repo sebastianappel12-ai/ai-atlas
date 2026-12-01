@@ -12,45 +12,49 @@
     "city": "Memphis"
   },
   "state": "TN",
-  "power_mw_now": 946,
-  "power_mw_planned": 2065,
+  "power_mw_now": 1246,
+  "power_mw_planned": 2395,
   "status": "operating",
   "est_chips": {
-    "count": 1824154,
+    "count": 2122284,
     "type": "H100-equivalents",
     "estimate": true
   },
-  "est_cost_usd": 57997342000,
+  "est_cost_usd": 67278432000,
   "grid_region": "TVA",
   "power_deal_ids": [],
   "timeline": [
-    {
-      "date": "2025-02-28",
-      "event": "Land clearing begins next to the existing building."
-    },
-    {
-      "date": "2025-09-08",
-      "event": "Battery facility connected to the building. 121 air-cooled chillers installed, which could support 200 MW. In the Duke faciltiy in nearby Mississippi, several natural gas turbines are in place but not fully connected up."
-    },
-    {
-      "date": "2025-10-19",
-      "event": "Battery facility looks complete (though more might be added). Turbines look connected up, minimal construction around them. We believe this state corresponds to the first compute cluster brought online at this site of \"approximately…"
-    },
-    {
-      "date": "2026-01-13",
-      "event": "Since October, an array of dry cooling air-cooled condensers has been added (the array of large fans to the left of the building), and appears almost complete. Two more similar arrays appear to be under construction. More air-cooled…"
-    },
     {
       "date": "2026-04-06",
       "event": "The first array of dry cooling air-cooled condensers for Building 1 has been completed and is operational. A second array, with larger fans, is about halfway complete (located to the south of the first array). More chillers have also been…"
     },
     {
       "date": "2026-06-15",
-      "event": "The site is estimated to have at least ~830 MW of GPU server power, with at least \"at least 220,000 additional GB300 processors and over 400 additional megawatts of compute power\", corresponding to the \"next phase of expansion\" found in…"
+      "event": "The roof for Building 3 is halfway complete. Building 2 has a 6x24 fan array completed and it added many portable chillers similar to those found at Building 1 to its periphery. The site is estimated to have at least ~830 MW of GPU server…"
     },
     {
-      "date": "2027-02-25",
-      "event": "Building 3 is estimated to be completed. The site is predicted to have enough power infrastructure installed for a total of 1.5 GW of IT Power. Based on building plans we predict the addition of three more cooling arrays similar to the…"
+      "date": "2026-08-20",
+      "event": "The Tennessee Valley Authority (TVA) board approved a new service agreement making more than 100 MW of firm power available to Building 1 (Macrohard) and Building 3 (Minihard) SpaceXAI said it will build its own transmission lines and…"
+    },
+    {
+      "date": "2026-09-16",
+      "event": "Building 3 is partially operational, based on a completed 6x24 fan array on its north side, this array is similar to those found at the other buildings. We assume operability of the array based on colored motion artifacts. The footprint of…"
+    },
+    {
+      "date": "2026-10-06",
+      "event": "Construction of the Spam data center begins at the former Hormel building at the center of the site, we label it Building 5. Sentinel-2 imagery shows land clearing occuring in the periphery of the building, presumably preparing for the…"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "Building 3's second 6x24 array, south of the building, is complete, increasing its operational capacity. Building 1's mobile chillers have dropped from 224 to 138, lowering its cooling-based estimate. Building 2's second 6x24 fan array…"
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Building 4 (\"Gun Range\") is projected to be fully operational. On October 31, Musk said that \"Gun Range is tracking to be operational by end of November\", with about 220,000 GB300s. Given the pace so far, with one of Gun Range's two 6x24…"
+    },
+    {
+      "date": "2027-03-05",
+      "event": "Buidling 5 (\"Spam\") is projected to be fully operational. From the same post by Musk on October 31 we get a suggestion that Spam would be operational in December 2026, with about 200,000 GB300s configured for inference. Given the pace so…"
     }
   ],
   "epoch_id": "Colossus 2",
@@ -58,11 +62,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-11-23",
+      "date": "2026-12-01",
       "kind": "dataset",
-      "quote": "Colossus 2: current power 946 MW; owner SpaceXAI."
+      "quote": "Colossus 2: current power 1246 MW; owner SpaceXAI."
     }
   ],
-  "last_checked": "2026-11-23",
-  "explain": "Colossus 2 is an operating AI data center in Memphis, TN, owned by xai and used by anthropic, anysphere. Epoch AI estimates it draws 946 MW today and 2,065 MW when finished."
+  "last_checked": "2026-12-01",
+  "explain": "Colossus 2 is an operating AI data center in Memphis, TN, owned by xai and used by anthropic, anysphere. Epoch AI estimates it draws 1,246 MW today and 2,395 MW when finished."
 }

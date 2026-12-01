@@ -10,14 +10,14 @@
   },
   "state": "LA",
   "power_mw_now": 0,
-  "power_mw_planned": 2203,
+  "power_mw_planned": 2786,
   "status": "under_construction",
   "est_chips": {
-    "count": 4142944,
+    "count": 5239919,
     "type": "H100-equivalents",
     "estimate": true
   },
-  "est_cost_usd": 61823424000,
+  "est_cost_usd": 78188448000,
   "grid_region": "MISO",
   "power_deal_ids": [
     "meta-entergy-hyperion-gas-plants-2025"
@@ -36,12 +36,16 @@
       "event": "Building 1 and 2 roof is finished and cooling is at an advanced stage of installation. Building 3 and 6 roof and cooling in progress."
     },
     {
-      "date": "2026-12-01",
-      "event": "New power stations are in service for a 1.8 GW load at Holly Ridge. However, the data center is still not operational."
+      "date": "2026-09-19",
+      "event": "Satellite imagery shows Buildings 1-3 are complete and their cooling install nears completion. Building 4 is under construction. Building 5 roof is almost complete and cooling install continues. Building 6 roof is complete and cooling…"
     },
     {
-      "date": "2028-01-01",
-      "event": "First phase is operational, based on a Meta blog post. We assume that this aligns with the three natural gas turbines being completed, for a total of 2262 MW capacity, but that these turbines have a backup role. This is close to the 1800…"
+      "date": "2028-12-31",
+      "event": "Entergy Louisiana estimates that two gas turbine generation facilities totaling 1508 MW adjacent to the Meta campus will be operational by the end of 2028. We believe that all nine buildings will be operational by the estimated operational…"
+    },
+    {
+      "date": "2029-12-31",
+      "event": "Entergy Louisiana estimates that the remaining gas turbine facility at a nearby site will come online in 2029."
     }
   ],
   "epoch_id": "Meta Hyperion",
@@ -49,11 +53,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-11-23",
+      "date": "2026-12-01",
       "kind": "dataset",
       "quote": "Meta Hyperion: current power 0 MW; owner Meta."
     }
   ],
-  "last_checked": "2026-11-23",
-  "explain": "Meta Hyperion is an under-construction AI data center in Holly Ridge, LA, owned by meta. Epoch AI estimates it draws 0 MW today and 2,203 MW when finished."
+  "last_checked": "2026-12-01",
+  "explain": "Meta Hyperion is an under-construction AI data center in Holly Ridge, LA, owned by meta. Epoch AI estimates it draws 0 MW today and 2,786 MW when finished."
 }

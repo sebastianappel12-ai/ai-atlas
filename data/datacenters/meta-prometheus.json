@@ -9,7 +9,7 @@
     "city": "New Albany"
   },
   "state": "OH",
-  "power_mw_now": 471,
+  "power_mw_now": 676,
   "power_mw_planned": 1328,
   "status": "operating",
   "est_chips": {
@@ -61,11 +61,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-11-23",
+      "date": "2026-12-01",
       "kind": "dataset",
-      "quote": "Meta Prometheus: current power 471 MW; owner Meta."
+      "quote": "Meta Prometheus: current power 676 MW; owner Meta."
     }
   ],
-  "last_checked": "2026-11-23",
-  "explain": "Meta Prometheus is an operating AI data center in New Albany, OH, owned by meta. Epoch AI estimates it draws 471 MW today and 1,328 MW when finished."
+  "last_checked": "2026-12-01",
+  "explain": "Meta Prometheus is an operating AI data center in New Albany, OH, owned by meta. Epoch AI estimates it draws 676 MW today and 1,328 MW when finished."
 }

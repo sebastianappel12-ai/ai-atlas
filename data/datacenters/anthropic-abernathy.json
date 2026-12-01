@@ -1,0 +1,53 @@
+{
+  "id": "anthropic-abernathy",
+  "name": "Anthropic Abernathy",
+  "owner": "anthropic",
+  "tenants": [],
+  "location": {
+    "lat": 33.8324,
+    "lon": -101.843,
+    "city": "Abernathy"
+  },
+  "state": "TX",
+  "power_mw_now": 0,
+  "power_mw_planned": 240,
+  "status": "under_construction",
+  "est_chips": {
+    "count": 234462,
+    "type": "H100-equivalents",
+    "estimate": true
+  },
+  "est_cost_usd": 6364176000,
+  "grid_region": "SWPP",
+  "power_deal_ids": [],
+  "timeline": [
+    {
+      "date": "2025-12-01",
+      "event": "Land clearing begins. This is based on Sentinel-2 imagery, and the lease being signed roughly 2 months prior."
+    },
+    {
+      "date": "2026-03-01",
+      "event": "Building 1 construction begins. This is based on Sentinel-2 imagery."
+    },
+    {
+      "date": "2026-05-13",
+      "event": "Building 1 construction is well underway with roughly half the roof installed. This is based on high-resolution satellite imagery from this date."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Building 1 is projected to be operational at full capacity. This is based on the lease starting in Q4 2026 and the building construction appearing roughly half-complete in the May image."
+    }
+  ],
+  "epoch_id": "Anthropic Abernathy",
+  "sources": [
+    {
+      "url": "https://epoch.ai/data/data-centers",
+      "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
+      "date": "2026-12-01",
+      "kind": "dataset",
+      "quote": "Anthropic Abernathy: current power 0 MW; owner AI XPV Platform."
+    }
+  ],
+  "last_checked": "2026-12-01",
+  "explain": "Anthropic Abernathy is an under-construction AI data center in Abernathy, TX, owned by anthropic. Epoch AI estimates it draws 0 MW today and 240 MW when finished."
+}

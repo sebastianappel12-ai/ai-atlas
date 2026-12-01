@@ -1,8 +1,8 @@
 {
   "source": "U.S. Energy Information Administration, Form EIA-860M (public domain)",
-  "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx",
-  "title": "Inventory of Operating Generators as of September 2026",
-  "imported": "2026-11-02",
+  "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+  "title": "Inventory of Operating Generators as of October 2026",
+  "imported": "2026-12-01",
   "min_mw": 50,
   "plants": [
     {
@@ -1029,17 +1029,6 @@
       "ba": "BPAT"
     },
     {
-      "id": "3459",
-      "name": "Sabine",
-      "operator": "Entergy Texas Inc.",
-      "fuel": "gas",
-      "mw": 1811.8,
-      "lat": 30.0242,
-      "lon": -93.878,
-      "state": "TX",
-      "ba": "MISO"
-    },
-    {
       "id": "2594",
       "name": "Oswego Harbor Power",
       "operator": "Oswego Harbor Power",
@@ -2027,6 +2016,17 @@
       "lat": 44.2806,
       "lon": -87.5369,
       "state": "WI",
+      "ba": "MISO"
+    },
+    {
+      "id": "66621",
+      "name": "Orange County Advanced Power Station",
+      "operator": "Entergy Texas Inc.",
+      "fuel": "gas",
+      "mw": 1306,
+      "lat": 30.0253,
+      "lon": -93.8713,
+      "state": "TX",
       "ba": "MISO"
     },
     {
@@ -5231,6 +5231,17 @@
       "ba": "NYIS"
     },
     {
+      "id": "65500",
+      "name": "Revolution Wind",
+      "operator": "Orsted Wind Power North America LLC",
+      "fuel": "wind",
+      "mw": 715,
+      "lat": 41.1522,
+      "lon": -71.0778,
+      "state": "RI",
+      "ba": "ISNE"
+    },
+    {
       "id": "7999",
       "name": "Grays Harbor Energy Facility",
       "operator": "Invenergy Services LLC",
@@ -6252,6 +6263,17 @@
       "lon": -74.0051,
       "state": "NY",
       "ba": "NYIS"
+    },
+    {
+      "id": "68758",
+      "name": "Easley Solar",
+      "operator": "IPX Power USA, LLC",
+      "fuel": "battery",
+      "mw": 640,
+      "lat": 33.7227,
+      "lon": -115.326,
+      "state": "CA",
+      "ba": "CISO"
     },
     {
       "id": "55112",
@@ -8065,6 +8087,17 @@
       "lat": 37.4497,
       "lon": -87.0806,
       "state": "KY",
+      "ba": "MISO"
+    },
+    {
+      "id": "3459",
+      "name": "Sabine",
+      "operator": "Entergy Texas Inc.",
+      "fuel": "gas",
+      "mw": 507.4,
+      "lat": 30.0242,
+      "lon": -93.878,
+      "state": "TX",
       "ba": "MISO"
     },
     {
@@ -10487,17 +10520,6 @@
       "ba": "CISO"
     },
     {
-      "id": "68758",
-      "name": "Easley Solar",
-      "operator": "IPX Power USA, LLC",
-      "fuel": "battery",
-      "mw": 350,
-      "lat": 33.7227,
-      "lon": -115.326,
-      "state": "CA",
-      "ba": "CISO"
-    },
-    {
       "id": "7030",
       "name": "Major Oak Power",
       "operator": "Major Oak Power, LLC",
@@ -10880,6 +10902,17 @@
       "lon": -88.8908,
       "state": "IL",
       "ba": "MISO"
+    },
+    {
+      "id": "69040",
+      "name": "Arroyo Solar",
+      "operator": "Public Service Co of Colorado",
+      "fuel": "solar",
+      "mw": 335,
+      "lat": 38.1617,
+      "lon": -104.5488,
+      "state": "CO",
+      "ba": "PSCO"
     },
     {
       "id": "56164",
@@ -12003,6 +12036,17 @@
       "ba": "ERCO"
     },
     {
+      "id": "63798",
+      "name": "Atlas",
+      "operator": "174 Power Global Corp.",
+      "fuel": "solar",
+      "mw": 300,
+      "lat": 33.9435,
+      "lon": -113.7917,
+      "state": "AZ",
+      "ba": "AZPS"
+    },
+    {
       "id": "63803",
       "name": "Bronco Plains Wind, LLC",
       "operator": "Bronco Plains Wind, LLC",
@@ -12221,6 +12265,28 @@
       "lon": -102.7089,
       "state": "TX",
       "ba": "SWPP"
+    },
+    {
+      "id": "68866",
+      "name": "Santa Teresa Solar",
+      "operator": "Santa Teresa Solar",
+      "fuel": "battery",
+      "mw": 300,
+      "lat": 31.8055,
+      "lon": -106.6989,
+      "state": "NM",
+      "ba": "EPE"
+    },
+    {
+      "id": "69055",
+      "name": "ATLAS SOLAR IV",
+      "operator": "ATLAS SOLAR IV, LLC",
+      "fuel": "solar",
+      "mw": 300,
+      "lat": 33.5829,
+      "lon": -113.5769,
+      "state": "AZ",
+      "ba": "CISO"
     },
     {
       "id": "69298",
@@ -14530,6 +14596,17 @@
       "lon": -71.4474,
       "state": "MA",
       "ba": "ISNE"
+    },
+    {
+      "id": "69968",
+      "name": "Rumble Solar",
+      "operator": "Rumble Solar, LLC",
+      "fuel": "solar",
+      "mw": 250,
+      "lat": 35.3387,
+      "lon": -97.989,
+      "state": "OK",
+      "ba": "SWPP"
     },
     {
       "id": "60592",
@@ -16983,6 +17060,17 @@
       "ba": "MISO"
     },
     {
+      "id": "69879",
+      "name": "Ninnescah Flats Solar",
+      "operator": "Nextera Energy Resources",
+      "fuel": "solar",
+      "mw": 201.6,
+      "lat": 37.6288,
+      "lon": -98.5931,
+      "state": "KS",
+      "ba": "SWPP"
+    },
+    {
       "id": "64339",
       "name": "Horizon Hill Wind Project",
       "operator": "Horizon Hill Wind, LLC",
@@ -18611,6 +18699,17 @@
       "ba": "MISO"
     },
     {
+      "id": "68914",
+      "name": "Padua 3",
+      "operator": "Padua 3",
+      "fuel": "battery",
+      "mw": 200,
+      "lat": 29.3251,
+      "lon": -98.3256,
+      "state": "TX",
+      "ba": "ERCO"
+    },
+    {
       "id": "68915",
       "name": "Ferdinand Energy Center",
       "operator": "Ferdinand Grid, LLC",
@@ -19766,6 +19865,17 @@
       "ba": "BANC"
     },
     {
+      "id": "68319",
+      "name": "Nimbus Wind Farm",
+      "operator": "Nimbus Wind Farm LLC",
+      "fuel": "wind",
+      "mw": 183,
+      "lat": 36.2712,
+      "lon": -93.4068,
+      "state": "AR",
+      "ba": "MISO"
+    },
+    {
       "id": "62564",
       "name": "Elkhorn Battery Energy Storage System",
       "operator": "Pacific Gas & Electric Co.",
@@ -19907,6 +20017,17 @@
       "lon": -75.8208,
       "state": "MD",
       "ba": "PJM"
+    },
+    {
+      "id": "69579",
+      "name": "Honey Mesquite Wind, LLC",
+      "operator": "RWE Americas, LLC",
+      "fuel": "wind",
+      "mw": 180.5,
+      "lat": 32.0304,
+      "lon": -101.1672,
+      "state": "TX",
+      "ba": "ERCO"
     },
     {
       "id": "380",
@@ -23615,17 +23736,6 @@
       "ba": "ERCO"
     },
     {
-      "id": "68866",
-      "name": "Santa Teresa Solar",
-      "operator": "Santa Teresa Solar",
-      "fuel": "solar",
-      "mw": 150,
-      "lat": 31.8055,
-      "lon": -106.6989,
-      "state": "NM",
-      "ba": "EPE"
-    },
-    {
       "id": "68879",
       "name": "Bocanova Energy Storage",
       "operator": "Bocanova Power LLC",
@@ -23767,6 +23877,17 @@
       "lon": -112.4956,
       "state": "AZ",
       "ba": "AZPS"
+    },
+    {
+      "id": "69540",
+      "name": "Rock Creek Solar",
+      "operator": "Rock Creek Solar LLC",
+      "fuel": "solar",
+      "mw": 150,
+      "lat": 41.7716,
+      "lon": -90.3575,
+      "state": "IA",
+      "ba": "MISO"
     },
     {
       "id": "69578",
@@ -27024,6 +27145,17 @@
       "ba": "ISNE"
     },
     {
+      "id": "66778",
+      "name": "Hart Solar Project",
+      "operator": "Hart Solar Partners, LLC",
+      "fuel": "solar",
+      "mw": 120,
+      "lat": 43.6929,
+      "lon": -86.321,
+      "state": "MI",
+      "ba": "MISO"
+    },
+    {
       "id": "66866",
       "name": "North Fork Solar Project",
       "operator": "North Fork Solar Project, LLC",
@@ -28508,6 +28640,17 @@
       "ba": "ERCO"
     },
     {
+      "id": "65338",
+      "name": "Union Ridge Solar",
+      "operator": "RWE Americas, LLC",
+      "fuel": "solar",
+      "mw": 108,
+      "lat": 39.9841,
+      "lon": -82.6413,
+      "state": "OH",
+      "ba": "PJM"
+    },
+    {
       "id": "69258",
       "name": "Cunningham Solar I & BESS",
       "operator": "Southwestern Public Service Co",
@@ -29949,6 +30092,28 @@
       "ba": "ERCO"
     },
     {
+      "id": "68851",
+      "name": "Hermes Solar PV",
+      "operator": "Bell 1 Solar, LLC",
+      "fuel": "solar",
+      "mw": 100.4,
+      "lat": 30.9898,
+      "lon": -97.1498,
+      "state": "TX",
+      "ba": "ERCO"
+    },
+    {
+      "id": "68852",
+      "name": "Hermes Storage BESS",
+      "operator": "Bell 1 Storage, LLC",
+      "fuel": "battery",
+      "mw": 100.4,
+      "lat": 30.9816,
+      "lon": -97.1429,
+      "state": "TX",
+      "ba": "ERCO"
+    },
+    {
       "id": "58587",
       "name": "Tuscola Wind II LLC",
       "operator": "Tuscola Wind II LLC",
@@ -31224,6 +31389,17 @@
       "ba": "ERCO"
     },
     {
+      "id": "68149",
+      "name": "Raven Storage",
+      "operator": "Raven Storage, LLC",
+      "fuel": "battery",
+      "mw": 100,
+      "lat": 29.5756,
+      "lon": -96.0887,
+      "state": "TX",
+      "ba": "ERCO"
+    },
+    {
       "id": "68189",
       "name": "Great Kiskadee Storage",
       "operator": "Great Kiskadee Storage, LLC",
@@ -32345,6 +32521,17 @@
       "ba": "MISO"
     },
     {
+      "id": "69629",
+      "name": "Big Muddy Solar",
+      "operator": "Big Muddy Solar Project, LLC",
+      "fuel": "solar",
+      "mw": 95,
+      "lat": 37.86,
+      "lon": -89.3,
+      "state": "IL",
+      "ba": "MISO"
+    },
+    {
       "id": "10883",
       "name": "Medical Area Total Energy Plant",
       "operator": "MATEP LLC",
@@ -32544,7 +32731,7 @@
     },
     {
       "id": "65050",
-      "name": "Mark Center Solar Project",
+      "name": "Mark Center Solar",
       "operator": "Naturgy Solar Operation USA LLC",
       "fuel": "solar",
       "mw": 94,
@@ -34082,7 +34269,7 @@
     {
       "id": "62544",
       "name": "Wilkinson Solar LLC",
-      "operator": "Dominion Renewable Energy",
+      "operator": "Enel Green Power NA, Inc.",
       "fuel": "solar",
       "mw": 80.6,
       "lat": 35.5968,
@@ -34566,7 +34753,7 @@
     {
       "id": "63745",
       "name": "Greensville County Solar Project, LLC",
-      "operator": "Dominion Energy Inc.",
+      "operator": "Enel Green Power NA, Inc.",
       "fuel": "solar",
       "mw": 80,
       "lat": 36.64,
@@ -34980,6 +35167,17 @@
       "lon": -78.0224,
       "state": "NC",
       "ba": "DUK"
+    },
+    {
+      "id": "69197",
+      "name": "Halifax County Solar",
+      "operator": "AES Clean Energy",
+      "fuel": "solar",
+      "mw": 80,
+      "lat": 36.2537,
+      "lon": -77.6884,
+      "state": "NC",
+      "ba": "PJM"
     },
     {
       "id": "69677",
@@ -36375,6 +36573,17 @@
       "ba": "FPC"
     },
     {
+      "id": "67666",
+      "name": "Sundance (CO)",
+      "operator": "Cypress Creek Renewables",
+      "fuel": "solar",
+      "mw": 74.9,
+      "lat": 39.4148,
+      "lon": -104.4481,
+      "state": "CO",
+      "ba": "PSCO"
+    },
+    {
       "id": "67692",
       "name": "Sundance Renewable Energy Center",
       "operator": "Duke Energy Florida, LLC",
@@ -36384,6 +36593,17 @@
       "lon": -83.2955,
       "state": "FL",
       "ba": "FPC"
+    },
+    {
+      "id": "67723",
+      "name": "Kingstree West 115",
+      "operator": "Kingstree West 115 LLC",
+      "fuel": "solar",
+      "mw": 74.9,
+      "lat": 33.694,
+      "lon": -79.954,
+      "state": "SC",
+      "ba": "CPLE"
     },
     {
       "id": "68052",
@@ -38155,6 +38375,17 @@
       "lon": -75.02,
       "state": "NJ",
       "ba": "PJM"
+    },
+    {
+      "id": "64167",
+      "name": "Hornet Solar",
+      "operator": "Hornet Solar LLC",
+      "fuel": "solar",
+      "mw": 73,
+      "lat": 35.387,
+      "lon": -81.029,
+      "state": "NC",
+      "ba": "DUK"
     },
     {
       "id": "64545",
@@ -40478,7 +40709,7 @@
       "id": "55699",
       "name": "Bayswater Peaking Facility LLC",
       "operator": "Bayswater Peaking Facility LLC",
-      "fuel": "gas",
+      "fuel": "other",
       "mw": 60.5,
       "lat": 40.6107,
       "lon": -73.7622,
@@ -41465,6 +41696,17 @@
       "ba": "PACE"
     },
     {
+      "id": "708",
+      "name": "Hammond",
+      "operator": "Georgia Power Co",
+      "fuel": "battery",
+      "mw": 57.5,
+      "lat": 34.2528,
+      "lon": -85.3456,
+      "state": "GA",
+      "ba": "SOCO"
+    },
+    {
       "id": "58124",
       "name": "Rothschild Biomass Cogen Facility",
       "operator": "Wisconsin Electric Power Co",
@@ -41969,6 +42211,17 @@
       "lon": -85.712,
       "state": "KY",
       "ba": "PJM"
+    },
+    {
+      "id": "69956",
+      "name": "Sanborn Hybrid 3",
+      "operator": "Terra-Gen Operating Co-Hybrid",
+      "fuel": "solar",
+      "mw": 55,
+      "lat": 34.996,
+      "lon": -118.114,
+      "state": "CA",
+      "ba": "CISO"
     },
     {
       "id": "3595",
@@ -44093,6 +44346,17 @@
       "ba": "WALC"
     },
     {
+      "id": "68850",
+      "name": "Gratiot Solar Park",
+      "operator": "DTE Electric Company",
+      "fuel": "solar",
+      "mw": 50,
+      "lat": 43.437,
+      "lon": -84.4984,
+      "state": "MI",
+      "ba": "MISO"
+    },
+    {
       "id": "68912",
       "name": "Padua 1",
       "operator": "Padua 1",
@@ -44102,6 +44366,17 @@
       "lon": -98.3256,
       "state": "TX",
       "ba": "ERCO"
+    },
+    {
+      "id": "68929",
+      "name": "Ruby Solar, LLC",
+      "operator": "Birch Creek Development",
+      "fuel": "solar",
+      "mw": 50,
+      "lat": 38.5958,
+      "lon": -89.1698,
+      "state": "IL",
+      "ba": "MISO"
     },
     {
       "id": "69030",
