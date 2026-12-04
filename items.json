@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "fetched": "2026-12-04T17:47:44.344Z",
+  "items": [
+    {
+      "id": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency?utm_source=rss",
+      "title": "Amazon (AWS): The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use",
+      "url": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency?utm_source=rss",
+      "date": "2026-12-04",
+      "origin": "newsroom",
+      "company": "amazon"
+    },
+    {
+      "id": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water?utm_source=rss",
+      "title": "Amazon (AWS): How Amazon cools data centers without water 90% of the year",
+      "url": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water?utm_source=rss",
+      "date": "2026-12-04",
+      "origin": "newsroom",
+      "company": "amazon"
+    },
+    {
+      "id": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=rss",
+      "title": "Amazon (AWS): New AWS research shows that AI systems are the fastest-growing target for threat actors",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=rss",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "amazon"
+    },
+    {
+      "id": "https://newsroom.arm.com/blog/arm-openchain-iso-5230-conformance",
+      "title": "Arm Holdings: Open ecosystems scale when trust travels with the technology",
+      "url": "https://newsroom.arm.com/blog/arm-openchain-iso-5230-conformance",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "arm"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "title": "Alphabet (Google): Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "title": "Alphabet (Google): Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Alphabet (Google): Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "title": "Alphabet (Google): The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "title": "Alphabet (Google): Introducing MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "title": "Alphabet (Google): 3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "title": "Alphabet (Google): Supporting the U.S. government's guidance on post-quantum cryptography",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "title": "Alphabet (Google): Stay ahead of culture with YouTube Insights.",
+      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "title": "Microsoft: A philosopher’s take on AI: Responsibility must rest in human hands",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "microsoft"
+    }
+  ],
+  "pages": {
+    "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency?utm_source=rss": {
+      "key": "91f4331482b63d91",
+      "http": 200,
+      "chars": 10793
+    },
+    "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water?utm_source=rss": {
+      "key": "3d3dfa1a81185dc4",
+      "http": 200,
+      "chars": 11728
+    },
+    "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=rss": {
+      "key": "834a4de925209b2f",
+      "http": 200,
+      "chars": 13910
+    },
+    "https://newsroom.arm.com/blog/arm-openchain-iso-5230-conformance": {
+      "key": "4870ad07d71d1623",
+      "http": 200,
+      "chars": 9816
+    },
+    "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/": {
+      "key": "8485dc17d86a8c0a",
+      "http": 200,
+      "chars": 5053
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/": {
+      "key": "f66e56cdc92ac63c",
+      "http": 200,
+      "chars": 8627
+    },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+      "key": "cc1f9018dde7f1ad",
+      "http": 200,
+      "chars": 12632
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+      "key": "37e2b0d2c2bfc499",
+      "http": 200,
+      "chars": 13736
+    },
+    "https://blog.google/innovation-and-ai/technology/health/medgemma-2/": {
+      "key": "bebb008f859a9918",
+      "http": 200,
+      "chars": 9031
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": {
+      "key": "7269235ed2cd95bd",
+      "http": 200,
+      "chars": 10708
+    },
+    "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/": {
+      "key": "e0a05f532f4448eb",
+      "http": 200,
+      "chars": 5024
+    },
+    "https://blog.google/products/ads-commerce/youtube-insights-launch/": {
+      "key": "96a111cac0f4852c",
+      "http": 200,
+      "chars": 2534
+    },
+    "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/": {
+      "key": "b1ee197df4b08942",
+      "http": 200,
+      "chars": 11607
+    }
+  }
+}
