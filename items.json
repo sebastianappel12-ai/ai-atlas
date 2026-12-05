@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-05",
+  "fetched": "2026-12-05T17:48:45.365Z",
+  "items": [
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "title": "Amazon (AWS) filed a 8-K (items 8.01,9.01): FORM 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "date": "2026-12-04",
+      "origin": "sec",
+      "company": "amazon",
+      "extraUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm"
+      ]
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
+      "title": "NextEra Energy filed a 8-K (items 8.01,9.01): 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
+      "date": "2026-12-04",
+      "origin": "sec",
+      "company": "nextera",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+      "title": "NRG Energy filed a 8-K (items 8.01): FORM 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+      "date": "2026-12-04",
+      "origin": "sec",
+      "company": "nrg",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "title": "SpaceX filed a 8-K (items 2.03): 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "date": "2026-12-04",
+      "origin": "sec",
+      "company": "spacex",
+      "extraUrls": []
+    },
+    {
+      "id": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+      "title": "Microsoft: 7 legal aid groups test whether AI can help them serve more people",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+      "date": "2026-12-03",
+      "origin": "newsroom",
+      "company": "microsoft"
+    }
+  ],
+  "pages": {
+    "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm": {
+      "key": "b29c8e8a9e77d8e9",
+      "http": 200,
+      "chars": 6083
+    },
+    "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm": {
+      "key": "513059d32e3bf609",
+      "http": 200,
+      "chars": 9099
+    },
+    "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm": {
+      "key": "c5326a9fe5756ead",
+      "http": 200,
+      "chars": 11890
+    },
+    "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm": {
+      "key": "ce511d0e99a8bb22",
+      "http": 200,
+      "chars": 4425
+    },
+    "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm": {
+      "key": "bfa7e66d70d1c6ba",
+      "http": 200,
+      "chars": 5894
+    },
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm": {
+      "key": "c9ff00cea98fa2d8",
+      "http": 200,
+      "chars": 4375
+    },
+    "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/": {
+      "key": "57f7856c73a5d635",
+      "http": 200,
+      "chars": 10468
+    }
+  }
+}
