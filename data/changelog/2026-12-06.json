@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "entries": [
+    {
+      "kind": "revised",
+      "record": "deal",
+      "id": "apollo-spacex-financing-2026",
+      "summary": "Apollo-managed entity to finance about $40 billion of GPU pods for SpaceX via master finance lease — replaced by a newer version",
+      "via": "review"
+    },
+    {
+      "kind": "updated",
+      "record": "deal",
+      "id": "apollo-spacex-financing-2026-12",
+      "summary": "Apollo-managed lessor to buy up to $51.3B of GPU pods for SpaceX under signed master lease",
+      "via": "review"
+    }
+  ]
+}
