@@ -9,7 +9,7 @@
     "city": "Red Oak"
   },
   "state": "TX",
-  "power_mw_now": 77,
+  "power_mw_now": 154,
   "power_mw_planned": 185,
   "status": "operating",
   "est_chips": {
@@ -22,8 +22,8 @@
   "power_deal_ids": [],
   "timeline": [
     {
-      "date": "2023-04-30",
-      "event": "First signs of development/land clearing"
+      "date": "2023-03-01",
+      "event": "Land clearing begins."
     },
     {
       "date": "2025-08-25",
@@ -43,11 +43,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "kind": "dataset",
-      "quote": "Google Red Oak: current power 77 MW; owner Google."
+      "quote": "Google Red Oak: current power 154 MW; owner Google."
     }
   ],
-  "last_checked": "2026-12-01",
-  "explain": "Google Red Oak is an operating AI data center in Red Oak, TX, owned by google. Epoch AI estimates it draws 77 MW today and 185 MW when finished."
+  "last_checked": "2026-12-08",
+  "explain": "Google Red Oak is an operating AI data center in Red Oak, TX, owned by google. Epoch AI estimates it draws 154 MW today and 185 MW when finished."
 }
