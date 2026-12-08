@@ -9,9 +9,9 @@
     "city": "Fort Wayne"
   },
   "state": "IN",
-  "power_mw_now": 0,
+  "power_mw_now": 173,
   "power_mw_planned": 1035,
-  "status": "under_construction",
+  "status": "operating",
   "est_chips": {
     "count": 2940879,
     "type": "H100-equivalents",
@@ -59,11 +59,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "kind": "dataset",
-      "quote": "Google Fort Wayne: current power 0 MW; owner Google."
+      "quote": "Google Fort Wayne: current power 173 MW; owner Google."
     }
   ],
-  "last_checked": "2026-12-01",
-  "explain": "Google Fort Wayne is an under-construction AI data center in Fort Wayne, IN, owned by google. Epoch AI estimates it draws 0 MW today and 1,035 MW when finished."
+  "last_checked": "2026-12-08",
+  "explain": "Google Fort Wayne is an operating AI data center in Fort Wayne, IN, owned by google. Epoch AI estimates it draws 173 MW today and 1,035 MW when finished."
 }

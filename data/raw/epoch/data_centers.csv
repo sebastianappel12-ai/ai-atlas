@@ -47,6 +47,11 @@ Microsoft Fairwater Wisconsin,445679.63617988885,369,13.978458,Microsoft #confid
 - [Plan for 9-building and 6-building expansions](https://drive.google.com/file/d/1PQKzfauDNzabN7oNviMKTvsZmxlsUVpG/view?usp=sharing)
 - [OpenAI article mentioning they use Microsoft's Fairwater supercomputers](https://openai.com/index/mrc-supercomputer-networking/)
 ",https://docs.google.com/spreadsheets/d/1CRnOKjeb6z5VFPyeA7xaMrbppOD5dCS7TE20kvQyb8E/edit?usp=sharing,Microsoft AI WAN #confident,B200,B200,,,WE Energies,United States,"4800 90th St, Mount Pleasant, WI 53403"
+Google Fort Wayne,383021.72814552806,173,6.553585999999999,Google #confident,Google DeepMind #speculative,"- [Google's plans for wetlands in Fort Wayne](https://www.thelocalfw.com/what-to-know-about-googles-plans-for-wetlands-in-fort-wayne/)
+- [Data center's diesel generators](https://www.thelocalfw.com/data-center-diesel-generators/)
+- [Project's history and tax abatement](https://www.thelocalfw.com/data-centers-secrecy-and-tax-abatements/)
+- [City Council approval](https://citycouncildocuments.acfw.net/documents/download/2023-12-19/R-23-12-02.pdf)
+",https://docs.google.com/spreadsheets/d/1a3GgdEIeJqMwhqrfreQlnJM4GERZukdtP5QFg4xTtNo/edit?usp=sharing,,,,Google,,,United States,"6015 Adams Center Road, Fort Wayne, IN 46806"
 Google Columbus,331985.85144012125,303,11.478245999999999,Google #confident,Google DeepMind #speculative,"- [DCD article detailing early work beginning on the site ](https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-columbus-ohio-data-center/)
 - [Transmission line construction notice; details current site capacity, expansion, and maximum future site capacity ](https://www.aeptransmission.com/ohio/docs/Hartman%20Farms%20Extension%20No.%202%20138%20kV%20Transmission%20Line%20Project%20Construction%20Notice.pdf)
 ",https://docs.google.com/spreadsheets/d/17vNqp7jsx3CUwFeUfxIyI3KA0uZ0Bh7BNkrVyH77Ohs/edit?usp=sharing,,"TPU v5e,TPU v5p,TPU v6e,TPU v7","TPU v5e,TPU v5p,TPU v6e,TPU v7",,,,United States,"5076 S High St, Columbus, OH 43207"
@@ -61,6 +66,9 @@ Anthropic Lake Mariner,292829.71197574533,210,7.955219999999999,AI XPV Platform 
 Google Mesa,289540.17180394137,183,6.932405999999999,Google #confident,,"- [DCD article on the site breaking ground](https://www.datacenterdynamics.com/en/news/google-breaks-ground-on-mesa-data-center-campus-in-arizona/)
 - [DCD article on announcement to build Building 2](https://www.datacenterdynamics.com/en/news/google-files-to-build-second-data-center-at-mesa-campus-in-arizona/)
 ",https://docs.google.com/spreadsheets/d/1A_7rJWFKkspUPlYTmyg5JKL18OIzVgwLdhy3YbLs3eQ/edit?usp=sharing,,"TPU v6e,TPU v5p","TPU v6e,TPU v5p",,,,United States,
+Google Red Oak,279434.0576048509,154,5.8338280000000005,Google #confident,,"- [Media coverage confirming location, project name, investment size, and some timing](https://www.mysanantonio.com/business/article/google-texas-data-center-21236627.php)
+- [Google PUE data listing the Red Oak site from Q1 2026](https://datacenters.google/efficiency/)
+",https://docs.google.com/spreadsheets/d/1qxeBYFdHeNePrvSQdGmO608SBGSLgW6Hrtf_HxcgNfw/edit?usp=sharing,,TPU v6e,TPU v6e,,,,United States,"330 Austin Blvd, Red Oak, TX 75154"
 Colossus 1,275795.85649317835,340,12.87988,SpaceXAI #confident,Anthropic #confident,"- [May 2025 Electricity Provider Disclosure](https://drive.google.com/file/d/17WAFThn95X85ebzA_e19R1zYycwFzAl2/view?usp=sharing)
 - [July 2025 Permit for Gas Turbines](https://www.scribd.com/document/883601734/01156-01PC-070225-Permit)
 - [Southern Environmental Law Center Gas Permit Appeal, with additional satellite images](https://cdn.arstechnica.net/wp-content/uploads/2025/07/NAACP-and-YGGs-xAI-Air-Permit-Appeal-7-15-2025.pdf)
@@ -75,6 +83,10 @@ CoreWeave Denton TX,252652.85497726125,262,9.925084,CoreWeave #confident,OpenAI 
 - [TMF - Core Scientific Q4 2025 Earnings Transcript](https://www.fool.com/earnings/call-transcripts/2026/03/02/core-scientific-corz-q4-2025-earnings-transcript/)
 - [WSJ - plans to rent to OpenAI](https://www.wsj.com/tech/ai/coreweave-stock-market-ai-bubble-a3c8c321)
 ",https://docs.google.com/spreadsheets/d/1xIG1Y6Rg3s4ShcmUUgwodjgLphcXRLqMqpDcrXh34jQ/edit?usp=sharingsharing,,B200,B200,,,,United States,"8171 Jim Christal Rd, Denton, TX 76207"
+OpenAI Stargate UAE,252652.85497726125,200,7.5764,G42 #likely,OpenAI #confident,"- [News update with timelapse of construction](https://www.khaleejtimes.com/uae/stargate-uae-phase-1-in-two-years)
+- [Announcement of the (separate) 100 MW Khazna Ajman data center](https://khaznadatacenters.com/press-release/khazna-announces-the-uaes-first-ai-optimized-data-center-and-the-largest-in-its-portfolio-powering-the-nations-drive-toward-ai-leadership/), which started earlier and has a similar design to the Stargate buildings.
+- [News about the US approval of NVIDIA chips in the UAE](https://www.bloomberg.com/news/articles/2025-10-09/us-approves-several-billion-dollars-of-nvidia-nvda-ai-chip-sales-to-uae)
+",https://docs.google.com/spreadsheets/d/11es1WqQ3StAuMjFOYQ1wzq6YpwQCb-Uz996EvZpnsAs/edit?usp=sharing,Stargate #confident,B300,"B300,R200","Softbank,Oracle,NVIDIA,Cisco,G42",,,United Arab Emirates,"Nexus L&T Project Office, Al Bihouth, Al Dhafrah, Abu Dhabi, United Arab Emirates"
 QTS Richmond 1,242546.7407781708,238,9.015915999999999,,,"- [Richmond 1 factsheet](https://qtsdatacenters.com/data-centers/richmond-1/)
 - [Environmental permit detailing power generation](https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000)
 ",https://docs.google.com/spreadsheets/d/1tCoNEu-EK4B261RUWGlDO_341hPs9hnwBtkGO2dDOcA/edit?usp=sharing,,,,,,Dominion Energy,United States,"6000 Technology Blvd, Sandston, VA 23150"
@@ -201,13 +213,10 @@ Google Waltham Cross,123799.89893885801,88,3.3336159999999997,Google #confident,
 - [Planning application description (CPRE Hertfordshire)](https://www.cpreherts.org.uk/resources/land-at-maxwells-farm-west-great-cambridge-road-cheshunt-hertfordshire/)
 
 ",https://docs.google.com/spreadsheets/d/1vXTZsF2JXQCSUH20Gx6_kumpzQLuoVebrndE2lHmGTM/edit?usp=sharing,,TPU v6e,TPU v6e,,,"Shell Energy Europe,Engie",United Kingdom,"Land at Maxwell's Farm West, Great Cambridge Road, Cheshunt, EN8 8XH"
-VNET Bayin Ulanqab,122789.28751894896,221,8.371922,ByteDance #speculative,ByteDance #speculative,"_Sources have been withheld to protect their availability. Those sources are available to researchers on request at info@epoch.ai._
-",https://docs.google.com/spreadsheets/d/1zHNmd-avKvWoJc_ivOj6u54g9OyIDjM2-ybubuxj2yc/edit?usp=drive_link,10 GW Hyperscale 2.0 #confident,Ascend 910C,Ascend 910C,,,,China,"Bayin, Ulanqab, China"
 Google Arcola,108135.42193026781,77,2.9169140000000002,Google #confident,,"- [Google Investing $1B To Improve Northern Virginia Data Centers (via Aterio)](https://www.bisnow.com/national/news/data-center/google-investing-1b-to-improve-northern-virginia-data-centers-124025)
 ",https://docs.google.com/spreadsheets/d/1XNyE95_WdfMangRolxlJQugH_aFGxDyZFHzqAOelLD4/edit?usp=sharing,,"TPU v6e,TPU v7","TPU v6e,TPU v7",,,,United States,"42575 Arcola Blvd, Sterling, VA 20166"
-Google Red Oak,108135.42193026781,77,2.9169140000000002,Google #confident,,"- [Media coverage confirming location, project name, investment size, and some timing](https://www.mysanantonio.com/business/article/google-texas-data-center-21236627.php)
-- [Google PUE data listing the Red Oak site from Q1 2026](https://datacenters.google/efficiency/)
-",https://docs.google.com/spreadsheets/d/1qxeBYFdHeNePrvSQdGmO608SBGSLgW6Hrtf_HxcgNfw/edit?usp=sharing,,TPU v6e,TPU v6e,,,,United States,"330 Austin Blvd, Red Oak, TX 75154"
+VNET Bayin Ulanqab,107630.11622031328,221,8.371922,ByteDance #speculative,ByteDance #speculative,"_Sources have been withheld to protect their availability. Those sources are available to researchers on request at info@epoch.ai._
+",https://docs.google.com/spreadsheets/d/1zHNmd-avKvWoJc_ivOj6u54g9OyIDjM2-ybubuxj2yc/edit?usp=drive_link,10 GW Hyperscale 2.0 #confident,Ascend 910C,Ascend 910C,,,,China,"Bayin, Ulanqab, China"
 Google Papillion,100555.83628094998,237,8.978034,Google #confident,Google DeepMind #speculative,"- [Draft basis of air permit with details of cooling towers](https://drive.google.com/file/d/1nONzuLnpMPST0bOINDKXmSZ0ANlynYY0/view?usp=sharing)
 - Google’s [2025 Environmental Report](https://sustainability.google/reports/google-2025-environmental-report/) Page 109.
 
@@ -251,6 +260,8 @@ Core42 Lake Mariner,71753.4108135422,58,2.197156,Core42 #confident,G42 #likely,"
 - [DCD article suggesting that Fluidstack will deploy Google TPUs at Lake Mariner](https://www.datacenterdynamics.com/en/news/google-offers-its-tpus-to-ai-cloud-providers-report/)
 - [Announcement of Anthropic-Fluidstack partnership, including data center(s) in New York](https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure)
 ",https://docs.google.com/spreadsheets/d/11RE1IAiuyFAcPcYMPMG4-ev3C13N84c5fq4TY8JK6wY/edit?usp=sharing,,B200,B200,Google,,,United States,"7725 Lake Rd, Barker, NY 14012"
+China Unicom Hohhot,70976.84133400707,105,3.9776099999999994,China Unicom #confident,,"_Sources have been withheld to protect their availability. Those sources are available to researchers on request at info@epoch.ai._
+",https://docs.google.com/spreadsheets/d/1DHo15Ip1MOjhg-wtJqmFCKhtCg4hClWRDZyp0jV_49A/edit?usp=sharing,,"Ascend 910B,Ascend 910C","Ascend 910B,Ascend 910C,Ascend 950DT",,,,China,
 Microsoft SAT40,64679.13087417888,75,2.84115,Microsoft #confident,,"- [TDLR for SAT40 (Building 2)](https://www.tdlr.texas.gov/TABS/Search/Project/TABS2023013247)
 - [TDLR for a set of three long buildings, which includes the first building we believe is for AI (Building 1)](https://www.tdlr.texas.gov/TABS/Search/Project/EABPRJB8824650)
 ",https://docs.google.com/spreadsheets/d/1wtryXxH9tEtc3gatXW1GmwtJzZB3uKkSD0Pw-RJBZnY/edit?usp=sharing,,"H100,B300","H100,B300",,,,United States,"15000 Lambda Drive, San Antonio, TX 78245"
@@ -293,6 +304,8 @@ Vantage TX1,38706.417382516425,32,1.212224,,,"- [Construction Permitting for TX1
 - [Construction Permitting for TX12](https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026001234)
 - [Air quality permitting that references TX13](https://drive.google.com/file/d/1rbF-RT5Sq-iZ26hK5cKzbM2K4Vq2vObY/view?usp=sharing)
 ",https://docs.google.com/spreadsheets/d/1PA0eDftvbL8OQPbFyoGGPzBK_j1xEtYcZqs-cGOreVE/edit?usp=drivesdk,,B200,B200,,,,United States,"14720 Omicron Dr, San Antonio, TX 78245"
+China Mobile Horinger,34916.6245578575,72,2.7275039999999997,China Mobile #confident,,"_Sources have been withheld to protect their availability. Those sources are available to researchers on request at info@epoch.ai._
+",https://docs.google.com/spreadsheets/d/1X0WYHmPzLEi-d-przoq_F2AV3Zqassez6NzpWwKN86k/edit?usp=sharing,,"Ascend 910C,Ascend 910B","Ascend 910C,Ascend 910B,Ascend 950PR,Ascend 950DT",,,,China,"Yun Zhan Xi Jie, He Lin Ge Er Xian, Hu He Hao Te Shi, Nei Meng Gu Zi Zhi Qu, China, 010111"
 Mistral Bruyères-le-Châtel,34866.09398686205,31,1.174342,Mistral AI #likely,Mistral AI #confident,"- [Mistral Compute](https://mistral.ai/products/compute/)
 - [Mistral raises $830M in debt for a data center near Paris (TechCrunch)](https://techcrunch.com/2026/03/30/mistral-ai-raises-830m-in-debt-to-set-up-a-data-center-near-paris/)
 - [Eclairion Bruyères-le-](https://baxtel.com/data-center/eclairion-bruyeres-le-chatel)[Châtel ](https://eclairion.com/sites/bruyeres-le-chatel)[facility](https://baxtel.com/data-center/eclairion-bruyeres-le-chatel)
@@ -371,12 +384,7 @@ Goodnight,0,0,0,Google #speculative,Google DeepMind #speculative,"- [Amended tax
 ",https://docs.google.com/spreadsheets/d/1NE3R883YwdkSNVCbVJfy5nMCDy99eNA1wRdwikcJYWk/edit?usp=sharing,,,"B300,R200",,"Crusoe,Hoffman",Serena,United States,"10001 Lima Rd, Claude, TX 79019"
 Google Cedar Rapids,0,0,0,Google #confident,Google DeepMind #speculative,"- [MISO new load announcements](https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf), featuring 600 MW for Google in Cedar Rapids
 - [Permit application](https://www.govonlinesaas.com/LCPH/EasyAir/Public/EnSuite/Shared/Pages/util/StreamDoc.ashx?id=260&type=attachment) detailing the number of buildings, cooling towers, and backup generators.
-",https://docs.google.com/spreadsheets/d/1-ywhMnHBDsTCosaOfKibppdxI1n6GzqU1UL-v5Z1sVs/edit?usp=sharing,,,,,,,United States,"5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404"
-Google Fort Wayne,0,0,0,Google #confident,Google DeepMind #speculative,"- [Google's plans for wetlands in Fort Wayne](https://www.thelocalfw.com/what-to-know-about-googles-plans-for-wetlands-in-fort-wayne/)
-- [Data center's diesel generators](https://www.thelocalfw.com/data-center-diesel-generators/)
-- [Project's history and tax abatement](https://www.thelocalfw.com/data-centers-secrecy-and-tax-abatements/)
-- [City Council approval](https://citycouncildocuments.acfw.net/documents/download/2023-12-19/R-23-12-02.pdf)
-",https://docs.google.com/spreadsheets/d/1a3GgdEIeJqMwhqrfreQlnJM4GERZukdtP5QFg4xTtNo/edit?usp=sharing,,,,Google,,,United States,"6015 Adams Center Road, Fort Wayne, IN 46806"
+",https://docs.google.com/spreadsheets/d/1NZ4bfNiu7tRV_SoIW1LrlmduBpa7n8l8Swe-na5w1CY/edit?usp=sharing,,,,,,,United States,"5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404"
 Meta Bowling Green,0,0,0,Meta #confident,Meta #confident,"- [Meta letter to Middleton Township](https://drive.google.com/drive/folders/12Cz7AlZt4fJfWevNAWTfq8IyLfNHpajz)
 - [Construction notice for new transmission lines to data center substation](https://drive.google.com/file/d/1YBuaFsslxCAZxlJtSI0rXfNsFqddwaHN/view?usp=sharing)
 - [Ohio Power Siting Board announcement](https://archive.ph/lqgZw)
@@ -414,18 +422,15 @@ OpenAI Stargate Shackelford,0,0,0,Oracle #confident,OpenAI #confident,"- [Vantag
 - [Vantage LinkedIn post connecting the data center to OpenAI Stargate](https://web.archive.org/web/20260226203340/https://www.linkedin.com/posts/vantage-data-centers_ai-digitalinfrastructure-stargate-activity-7405254667062124544-FOcd/?rcm=ACoAAAmuuF4BvsgagH4Z8-Z8-0LaBPPY6467cAs)
 - [TDLR filing for first building (other buildings are also on TDLR)](https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024094)
 ",https://docs.google.com/spreadsheets/d/1MzNM0bbxwhChbKF-x1RT3ilZ0r8pU_ZPi9r5-w0z4A4/edit?usp=sharing,Stargate #confident,,,"Oracle,OpenAI",,,United States,"175 Private Road 1604, Abilene, TX 79601, Shackelford County"
-OpenAI Stargate UAE,0,0,0,G42 #likely,OpenAI #confident,"- [News update with timelapse of construction](https://www.khaleejtimes.com/uae/stargate-uae-phase-1-in-two-years)
-- [Announcement of the (separate) 100 MW Khazna Ajman data center](https://khaznadatacenters.com/press-release/khazna-announces-the-uaes-first-ai-optimized-data-center-and-the-largest-in-its-portfolio-powering-the-nations-drive-toward-ai-leadership/), which started earlier and has a similar design to the Stargate buildings.
-- [News about the US approval of NVIDIA chips in the UAE](https://www.bloomberg.com/news/articles/2025-10-09/us-approves-several-billion-dollars-of-nvidia-nvda-ai-chip-sales-to-uae)
-",https://docs.google.com/spreadsheets/d/11es1WqQ3StAuMjFOYQ1wzq6YpwQCb-Uz996EvZpnsAs/edit?usp=sharing,Stargate #confident,,"B300,R200","Softbank,Oracle,NVIDIA,Cisco,G42",,,United Arab Emirates,"Nexus L&T Project Office, Al Bihouth, Al Dhafrah, Abu Dhabi, United Arab Emirates"
 OpenAI Stargate Wisconsin,0,0,0,Oracle #confident,OpenAI #confident,"- [Data center page on Vantage website](https://vantage-dc.com/data-center-locations/north-america/port-washington-wisconsin)
 - [Environmental Analysis Summary](https://drive.google.com/file/d/1ft2ZzqAYZtsTqMwyML4eo_EFYuclVxE6/view?usp=sharing)
 ",https://docs.google.com/spreadsheets/d/1fjTxXhhaiFa7x1YBAAa7d2CcUrnSLGNJYOTd6o3xd04/edit?usp=sharing,Stargate #confident,,,,,,United States,
-QTS Cedar Rapids,0,0,0,Meta #speculative,Meta #speculative,"- [MISO new load announcements](https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf), including 616 MW in Cedar Rapids for a ""Shell Corp"" called SNA LLC.
-- [Article by The Gazette](https://www.thegazette.com/business/fast-start-to-cedar-rapids-data-center-projects/) featuring a rendering of Building 2 and 3.
-- [Article by Corridor Business Journal ](https://corridorbusiness.com/scope-of-qts-data-project-in-cedar-rapids-continuing-to-grow/)featuring a rendering of Buildings 1-3.
-- [Post by GLD Commercial ](https://www.gldcommercial.com/google-and-qts-data/)featuring a map with land assigned to QTS in Big Cedar Industrial Center.
-- [Post by SemiAnalysis](https://newsletter.semianalysis.com/p/meta-compute-everyone-wants-to-be) claiming Meta is the tenant for QTS Cedar Rapids.
+QTS Cedar Rapids,0,0,0,Meta #speculative,Meta #speculative,"- [MISO new load announcements, including 616 MW in Cedar Rapids for a ""Shell Corp"" called SNA LLC.](https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf)
+- [Article by The Gazette featuring a rendering of Building 2 and 3](https://www.thegazette.com/business/fast-start-to-cedar-rapids-data-center-projects/)
+- [Article by Corridor Business Journal featuring a rendering of Buildings 1-3](https://corridorbusiness.com/scope-of-qts-data-project-in-cedar-rapids-continuing-to-grow/)
+- [Post by GLD Commercial featuring a map with land assigned to QTS in Big Cedar Industrial Center](https://www.gldcommercial.com/google-and-qts-data/)
+- [Post by SemiAnalysis claiming Meta is the tenant for QTS Cedar Rapids](https://newsletter.semianalysis.com/p/meta-compute-everyone-wants-to-be)
+- [Meta job posting for Leased Facility Engineer in Cedar Rapids, evidence that Meta is the tenant (archived)](https://cdn.misoenergy.org/NEW%20LOAD%20ANNOUNCEMENTS%20IN%20MISO%20REGIONS%2012062024684954.pdf)
 ",https://docs.google.com/spreadsheets/d/1zXqoogyqGbmgvdu4vSTepZG3Cy8kMoJjp0n3KaZPkd4/edit?usp=sharing,,,"B300,R200",,,Alliant Energy,United States,"6200 76th Ave SW, Fairfax, IA 52228"
 QTS Eagle Mountain,0,0,0,Meta #speculative,Meta #speculative,"- [QTS Eagle Mountain website](https://q.com/data-centers/eagle-mountain/)
 - [DEQ Approval listing emergency generators](https://daqpermitting.utah.gov/DocViewer?IntDocID=155764&contentType=application/pdf)

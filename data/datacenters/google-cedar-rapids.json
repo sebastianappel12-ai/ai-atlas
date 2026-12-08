@@ -10,44 +10,48 @@
   },
   "state": "IA",
   "power_mw_now": 0,
-  "power_mw_planned": 314,
+  "power_mw_planned": 698,
   "status": "under_construction",
   "est_chips": {
-    "count": 670136,
+    "count": 2484032,
     "type": "H100-equivalents",
     "estimate": true
   },
-  "est_cost_usd": 9887202000,
+  "est_cost_usd": 22047324000,
   "grid_region": "MISO",
   "power_deal_ids": [],
   "timeline": [
-    {
-      "date": "2024-06-14",
-      "event": "Land clearing begins."
-    },
-    {
-      "date": "2025-10-27",
-      "event": "Building 1 cooling towers and generators starting to be put in place. There's a foundation for Building 2 and 3."
-    },
     {
       "date": "2025-12-29",
       "event": "About half of Building 1 generators are in place. Building 2 roofing has started - about where Google Omaha Building 3 was on 2025-03-16."
     },
     {
       "date": "2026-04-16",
-      "event": "Building 1's generators are still only about halfway in place, and ~1/2 the cooling towers are still under construction. Building 2 roofing has been completed, and visible foundations have been built for cooling towers and generators."
+      "event": "Building 1's generators are still only about halfway in place, and ~1/2 the cooling towers are still under construction. Building 2 roofing has been completed, and visible foundations have been built for cooling towers and generators. This…"
+    },
+    {
+      "date": "2026-08-31",
+      "event": "Building 1 is nearing completion with seemingly all cooling installed. Building 2 has begun to install cooling and back up power equipment. Structures can be seen for 6 cooling towers which occupy half the space of a concrete foundation…"
+    },
+    {
+      "date": "2026-10-23",
+      "event": "Building 1 looks almost externally complete, with cooling towers and water tanks installed, and a finished substation. However, only about half of its backup generators are installed. This is unchanged since December 2025, which suggests…"
     },
     {
       "date": "2026-12-31",
-      "event": "Building 1 is operational. There is still work to be done since April, and Q4 2026 operational estimate was based on visible progress then."
+      "event": "Building 1 is operational. This is based on the visible progress in the Oct 23rd image, Alliant Energy reporting in July, and October 2026 that Google had energized transmission service and was ramping load."
     },
     {
-      "date": "2027-02-22",
-      "event": "Building 2 is operational. Based on Google Omaha Building 3 taking about 14 months from starting the roof to operation."
+      "date": "2027-08-28",
+      "event": "Building 2 is operational. Based on construction being about 8 months behind Building 1."
     },
     {
-      "date": "2027-05-23",
-      "event": "Building 3 is operational. Earlier satellite images suggest it was about 3 months behind Building 2."
+      "date": "2027-12-26",
+      "event": "Building 3 is operational. Earlier satellite images suggest it was about 4 months behind Building 2."
+    },
+    {
+      "date": "2029-03-23",
+      "event": "Building 4 is operational. As of October 2026 its lot was still only cleared and in use as a laydown yard, about where Building 1 was in August 2024. We apply Building 1's time from that stage to operation (about 29 months), starting from…"
     }
   ],
   "epoch_id": "Google Cedar Rapids",
@@ -55,11 +59,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "kind": "dataset",
       "quote": "Google Cedar Rapids: current power 0 MW; owner Google."
     }
   ],
-  "last_checked": "2026-12-01",
-  "explain": "Google Cedar Rapids is an under-construction AI data center in IA, IA, owned by google. Epoch AI estimates it draws 0 MW today and 314 MW when finished."
+  "last_checked": "2026-12-08",
+  "explain": "Google Cedar Rapids is an under-construction AI data center in IA, IA, owned by google. Epoch AI estimates it draws 0 MW today and 698 MW when finished."
 }

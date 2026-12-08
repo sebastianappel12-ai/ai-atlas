@@ -22,10 +22,6 @@
   "power_deal_ids": [],
   "timeline": [
     {
-      "date": "2023-10-01",
-      "event": "First signs of site preparation show up on satellite imagery."
-    },
-    {
       "date": "2025-09-08",
       "event": "Site preparation continues. Outline of a first building that is not the data center of interest Buildings 1 or 2 is visible."
     },
@@ -47,11 +43,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "kind": "dataset",
       "quote": "QTS Eagle Mountain: current power 0 MW; owner Meta."
     }
   ],
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-08",
   "explain": "QTS Eagle Mountain is an under-construction AI data center in Eagle Mountain, UT, owned by meta. Epoch AI estimates it draws 0 MW today and 411 MW when finished."
 }
