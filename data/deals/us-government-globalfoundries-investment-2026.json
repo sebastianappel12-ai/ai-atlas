@@ -1,0 +1,24 @@
+{
+  "id": "us-government-globalfoundries-investment-2026",
+  "from": "us-government",
+  "to": "globalfoundries",
+  "type": "investment",
+  "title": "U.S. Commerce Department to receive GlobalFoundries shares under Securities Issuance Agreement",
+  "amount_usd": null,
+  "amount_kind": "undisclosed",
+  "date": "2026-12-08",
+  "status": "announced",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000270/a6-ksiaxdec2026.htm",
+      "publisher": "sec.gov",
+      "date": "2026-12-10",
+      "kind": "sec_filing",
+      "quote": "Pursuant to the Agreement, GF will issue to the DOC 9,464,767 ordinary shares, par value $0.02 per share, of GF (the “Shares”), at an issuance price of $31.6965 per share."
+    }
+  ],
+  "confidence": "medium",
+  "last_checked": "2026-12-11",
+  "added": "2026-12-11",
+  "explain": "GlobalFoundries agreed to issue 9,464,767 of its shares to the U.S. Department of Commerce at $31.6965 per share, making the government a shareholder. The filing does not state a total dollar amount or what the shares are in exchange for, so no amount is listed."
+}
