@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-12",
+  "fetched": "2026-12-12T02:11:57.212Z",
+  "items": [
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "title": "Applied Materials filed a 10-K: 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "date": "2026-12-11",
+      "origin": "sec",
+      "company": "applied-materials",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+      "title": "Ciena filed a 10-K: 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+      "date": "2026-12-11",
+      "origin": "sec",
+      "company": "ciena",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/tve-20261208.htm",
+      "title": "Tennessee Valley Authority filed a 8-K (items 5.02,8.01,9.01): 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/tve-20261208.htm",
+      "date": "2026-12-11",
+      "origin": "sec",
+      "company": "tva",
+      "extraUrls": []
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "title": "Alphabet (Google): 14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "date": "2026-12-11",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "title": "Alphabet (Google): 10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "date": "2026-12-11",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "title": "Alphabet (Google): Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "date": "2026-12-11",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+      "title": "Microsoft: From Springfield to Okinawa: XBOX’s biggest news from The Game Awards",
+      "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+      "date": "2026-12-11",
+      "origin": "newsroom",
+      "company": "microsoft"
+    }
+  ],
+  "pages": {
+    "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm": {
+      "key": "21bc943dd4e1d6fa",
+      "http": 200,
+      "chars": 317658
+    },
+    "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm": {
+      "key": "6a71d73f9bef1bee",
+      "http": 200,
+      "chars": 387071
+    },
+    "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/tve-20261208.htm": {
+      "key": "d72bf6bc21af46c6",
+      "http": 200,
+      "chars": 3753
+    },
+    "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/": {
+      "key": "4c58a71e46ead95a",
+      "http": 200,
+      "chars": 11067
+    },
+    "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/": {
+      "key": "ae85202c347786f0",
+      "http": 200,
+      "chars": 13348
+    },
+    "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/": {
+      "key": "fb1b857333de281c",
+      "http": 200,
+      "chars": 5002
+    },
+    "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/": {
+      "key": "44fea0b06a6c4d5e",
+      "http": 200,
+      "chars": 7516
+    }
+  }
+}
