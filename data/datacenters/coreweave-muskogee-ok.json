@@ -23,7 +23,7 @@
   "timeline": [
     {
       "date": "2024-11-18",
-      "event": "Core Scientific, CoreWeave, and Port Muskogee publicly announce groundbreaking for the 100 MW Muskogee HPC data center. Core Scientific says the site will provide about 70 MW of critical IT load for CoreWeave's NVIDIA GPUs."
+      "event": "Land clearing begins. Core Scientific, CoreWeave, and Port Muskogee publicly announce groundbreaking for the 100 MW Muskogee HPC data center. Core Scientific says the site will provide about 70 MW of critical IT load for CoreWeave's NVIDIA…"
     },
     {
       "date": "2026-04-09",
@@ -47,11 +47,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "kind": "dataset",
       "quote": "CoreWeave Muskogee OK: current power 0 MW; owner CoreWeave."
     }
   ],
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-15",
   "explain": "CoreWeave Muskogee OK is an under-construction AI data center in OK, OK, owned by coreweave. Epoch AI estimates it draws 0 MW today and 181 MW when finished."
 }

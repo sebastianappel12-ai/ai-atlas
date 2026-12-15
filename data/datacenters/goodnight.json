@@ -38,6 +38,10 @@
       "event": "Progress is made on all buildings, Building 1 and 2 specically have begun to install cooling structures. The substation expansion seems to be nearing completion."
     },
     {
+      "date": "2026-09-20",
+      "event": "Progress is made on all buildings. Buildings 1 and 2 now have fully installed cooling units. Both are also in the process of adding backup generators on their periphery. Collections of BESSUPS have been added around the site and west of…"
+    },
+    {
       "date": "2027-03-15",
       "event": "Building 1 operational. This regulatory document lists the completion date for Building 1 as 2026-09-12, the current status suggests this estimate will not be met. Based on the timeline seen at the Abilene,Texas site for the same building…"
     },
@@ -55,11 +59,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "kind": "dataset",
       "quote": "Goodnight: current power 0 MW; owner Google."
     }
   ],
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-15",
   "explain": "Goodnight is an under-construction AI data center in Claude, TX, owned by google. Epoch AI estimates it draws 0 MW today and 1,294 MW when finished."
 }

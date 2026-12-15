@@ -12,21 +12,17 @@
   },
   "state": "WI",
   "power_mw_now": 369,
-  "power_mw_planned": 2715,
+  "power_mw_planned": 2816,
   "status": "operating",
   "est_chips": {
-    "count": 4527539,
+    "count": 7124811,
     "type": "H100-equivalents",
     "estimate": true
   },
-  "est_cost_usd": 85726966000,
+  "est_cost_usd": 88909054000,
   "grid_region": "MISO",
   "power_deal_ids": [],
   "timeline": [
-    {
-      "date": "2023-07-14",
-      "event": "Land clearing begins for Building 1."
-    },
     {
       "date": "2025-09-26",
       "event": "Building 1 cooling and backup generators all look complete from above but there is still construction visible around the building. Building 2 is well underway with a foundation and a complete substation. Large carpark and concrete area…"
@@ -44,12 +40,20 @@
       "event": "The main shell of Building 2 looks almost completed. In Area 2 (northwest of Buildings 1-2), the grading for the original design has been replaced with grading for the new 9-building design, making way for Buildings 3-11. Work continues on…"
     },
     {
-      "date": "2027-02-20",
-      "event": "Building 2 is operational. This is estimated based on (1) the delay between Building 1 and Building 2 starting land clearing, (2) in March 2025, a Microsoft spokesperson said “fully on track” with the first phase , where “southern…"
+      "date": "2026-10-23",
+      "event": "Building 2’s roof is complete and most of its cooling equipment is installed, with framing in place for the remaining fans. In Area 2, site preparation and foundation work continue, and the northern substation is further along than in May.…"
     },
     {
-      "date": "2028-05-13",
-      "event": "Buildings 3-11 are estimated to be operational. The grading for this revised 9-building plan was underway in May 2026, and we assume an average 2-year build time from that point."
+      "date": "2028-09-01",
+      "event": "Building 2 is operational. This is estimated from Microsoft announcing that this phase is scheduled to complete construction in mid-2028, plus an additional assumed 3 months between construction completion and operational status. The long…"
+    },
+    {
+      "date": "2029-02-01",
+      "event": "Buildings 3-6 are operational. This is estimated from Microsoft's June 2026 community boards, which plan the first four buildings in this area to complete construction in late 2028, to which we add the same 3-month operational lag we…"
+    },
+    {
+      "date": "2030-03-30",
+      "event": "Buildings 7-9 are operational. Microsoft plans the remaining buildings in this area to follow throughout 2028-2030. We assume construction finishes in early 2030, plus the same 3 months we assume for Building 2."
     }
   ],
   "epoch_id": "Microsoft Fairwater Wisconsin",
@@ -57,11 +61,11 @@
     {
       "url": "https://epoch.ai/data/data-centers",
       "publisher": "Epoch AI, Frontier Data Centers Hub (CC-BY)",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "kind": "dataset",
       "quote": "Microsoft Fairwater Wisconsin: current power 369 MW; owner Microsoft."
     }
   ],
-  "last_checked": "2026-12-08",
-  "explain": "Microsoft Fairwater Wisconsin is an operating AI data center in Mount Pleasant, WI, owned by microsoft and used by openai. Epoch AI estimates it draws 369 MW today and 2,715 MW when finished."
+  "last_checked": "2026-12-15",
+  "explain": "Microsoft Fairwater Wisconsin is an operating AI data center in Mount Pleasant, WI, owned by microsoft and used by openai. Epoch AI estimates it draws 369 MW today and 2,816 MW when finished."
 }
