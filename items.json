@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-18",
+  "fetched": "2026-12-18T15:39:23.842Z",
+  "items": [
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/core-20261216.htm",
+      "title": "Core Scientific filed a 8-K (items 7.01): 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/core-20261216.htm",
+      "date": "2026-12-17",
+      "origin": "sec",
+      "company": "core-scientific",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "title": "Micron Technology filed a 10-Q: 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "date": "2026-12-18",
+      "origin": "sec",
+      "company": "micron",
+      "extraUrls": []
+    },
+    {
+      "id": "https://www.aboutamazon.com/news/entertainment/blame-it-on-rome-prime-video?utm_source=rss",
+      "title": "Amazon (AWS): Watch the teaser trailer for romantic comedy 'Blame it on Rome,' coming to Prime Video February 26",
+      "url": "https://www.aboutamazon.com/news/entertainment/blame-it-on-rome-prime-video?utm_source=rss",
+      "date": "2026-12-18",
+      "origin": "newsroom",
+      "company": "amazon"
+    },
+    {
+      "id": "https://www.aboutamazon.com/news/entertainment/harry-potter-tv-series-films-audiobooks-prime-video?utm_source=rss",
+      "title": "Amazon (AWS): How to watch the ‘Harry Potter’ TV show and films on Prime Video",
+      "url": "https://www.aboutamazon.com/news/entertainment/harry-potter-tv-series-films-audiobooks-prime-video?utm_source=rss",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "amazon"
+    },
+    {
+      "id": "https://newsroom.arm.com/blog/sovereign-ai-chip-design",
+      "title": "Arm Holdings: Chip design is the foundation of sovereign AI",
+      "url": "https://newsroom.arm.com/blog/sovereign-ai-chip-design",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "arm"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "title": "Alphabet (Google): Here’s how we help cities time traffic lights to cut emissions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "title": "Alphabet (Google): Google.org supports pediatric literacy in Georgia.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "title": "Alphabet (Google): Inside our project to curb stop-and-go traffic",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "title": "Alphabet (Google): Google Play introduced more ways to reach, build, and grow in 2026.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "title": "Alphabet (Google): A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Alphabet (Google): Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "title": "Alphabet (Google): Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "google"
+    },
+    {
+      "id": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+      "title": "Microsoft: When propaganda becomes entertainment: How AI is changing foreign influence operations",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "microsoft"
+    },
+    {
+      "id": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+      "title": "Microsoft: Five concerns about AI and work, and what the evidence shows so far",
+      "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+      "date": "2026-12-17",
+      "origin": "newsroom",
+      "company": "microsoft"
+    }
+  ],
+  "pages": {
+    "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/core-20261216.htm": {
+      "key": "0264effbc435c2b8",
+      "http": 200,
+      "chars": 5114
+    },
+    "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm": {
+      "key": "af441d35a25d9750",
+      "http": 200,
+      "chars": 228751
+    },
+    "https://www.aboutamazon.com/news/entertainment/blame-it-on-rome-prime-video?utm_source=rss": {
+      "key": "a03d072a2efd2148",
+      "http": 200,
+      "chars": 6750
+    },
+    "https://www.aboutamazon.com/news/entertainment/harry-potter-tv-series-films-audiobooks-prime-video?utm_source=rss": {
+      "key": "07ae59dbd48e68e9",
+      "http": 200,
+      "chars": 12650
+    },
+    "https://newsroom.arm.com/blog/sovereign-ai-chip-design": {
+      "key": "9ef7ec375ec1195a",
+      "http": 200,
+      "chars": 9593
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/": {
+      "key": "9cc7c39709030e19",
+      "http": 200,
+      "chars": 4476
+    },
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/": {
+      "key": "01650b88c0c9d325",
+      "http": 200,
+      "chars": 4949
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/": {
+      "key": "7414a3b3eef9e43d",
+      "http": 200,
+      "chars": 9271
+    },
+    "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/": {
+      "key": "2591a1f5be06d7b0",
+      "http": 200,
+      "chars": 4703
+    },
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": {
+      "key": "538edcf4a3c11eaf",
+      "http": 200,
+      "chars": 12094
+    },
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+      "key": "68b223ca4c39b4c8",
+      "http": 200,
+      "chars": 11880
+    },
+    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
+      "key": "839530fbda4853bd",
+      "http": 200,
+      "chars": 4916
+    },
+    "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/": {
+      "key": "db4e2da767a1fc84",
+      "http": 200,
+      "chars": 11051
+    },
+    "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work": {
+      "key": "99e665f7258bf12c",
+      "http": 200,
+      "chars": 99
+    }
+  }
+}
