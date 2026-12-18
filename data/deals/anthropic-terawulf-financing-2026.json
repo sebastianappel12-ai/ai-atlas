@@ -1,0 +1,24 @@
+{
+  "id": "anthropic-terawulf-financing-2026",
+  "from": "anthropic",
+  "to": "terawulf",
+  "type": "financing",
+  "title": "Anthropic agrees to share interest cost on TeraWulf's $5.25B Kentucky campus notes",
+  "amount_usd": null,
+  "amount_kind": "undisclosed",
+  "date": "2026-12-16",
+  "status": "announced",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+      "publisher": "sec.gov",
+      "date": "2026-12-16",
+      "kind": "sec_filing",
+      "quote": "Anthropic, PBC (“Anthropic”), the tenant of the Company’s Justified Data Campus in Hawesville, Kentucky, entered into a letter agreement dated December 16, 2026, under which the Company and Anthropic will share the interest cost of the notes, with the Company bearing 8.5625% and Anthropic bearing 1.6875% of the 10.250% per annum total interest cost."
+    }
+  ],
+  "confidence": "high",
+  "last_checked": "2026-12-18",
+  "added": "2026-12-18",
+  "explain": "TeraWulf's subsidiary priced a $5.25 billion bond offering to fund the Kentucky data center campus that Anthropic leases. Anthropic agreed to pay 1.6875 percentage points of the 10.25% annual interest, and TeraWulf pays the other 8.5625 points. No dollar figure for Anthropic's share was stated, so the amount is left undisclosed."
+}
