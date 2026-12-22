@@ -1,141 +1,141 @@
 {
   "source": "U.S. Energy Information Administration, Hourly Electric Grid Monitor (EIA-930), public domain",
   "via": "EIA-930 six-month bulk file",
-  "updated": "2026-12-21T19:54:58.067Z",
+  "updated": "2026-12-22T17:39:07.989Z",
   "window": "last 24 hours of reported data",
   "regions": {
     "AECI": {
       "mix": {
-        "coal": 0.556,
-        "gas": 0.33,
+        "coal": 0.535,
+        "gas": 0.289,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
         "solar": 0,
-        "wind": 0.114,
+        "wind": 0.176,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "coal",
-      "clean": 0.114,
-      "demand_mw": 2226,
+      "clean": 0.176,
+      "demand_mw": 2096,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "AVA": {
       "mix": {
         "coal": 0,
-        "gas": 0.401,
+        "gas": 0.391,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.364,
-        "solar": 0,
-        "wind": 0.12,
+        "hydro": 0.274,
+        "solar": 0.001,
+        "wind": 0.215,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.114
+        "other": 0.12
       },
       "dominant": "gas",
-      "clean": 0.484,
-      "demand_mw": 1444,
+      "clean": 0.49,
+      "demand_mw": 1607,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "AVRN": {
       "mix": {
         "coal": 0,
-        "gas": 0.431,
+        "gas": 0.139,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
         "solar": 0,
-        "wind": 0.569,
+        "wind": 0.861,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "wind",
-      "clean": 0.569,
+      "clean": 0.861,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "AZPS": {
       "mix": {
-        "coal": 0.316,
-        "gas": 0.215,
+        "coal": 0.271,
+        "gas": 0.165,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.193,
-        "wind": 0.119,
-        "battery": 0.148,
+        "solar": 0.161,
+        "wind": 0.248,
+        "battery": 0.149,
         "geothermal": 0,
-        "other": 0.009
+        "other": 0.007
       },
       "dominant": "coal",
-      "clean": 0.312,
-      "demand_mw": 4537,
+      "clean": 0.409,
+      "demand_mw": 4570,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "BANC": {
       "mix": {
         "coal": 0,
-        "gas": 0.816,
+        "gas": 0.806,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.125,
-        "solar": 0.052,
+        "hydro": 0.129,
+        "solar": 0.055,
         "wind": 0,
-        "battery": 0,
+        "battery": 0.002,
         "geothermal": 0,
-        "other": 0.006
+        "other": 0.007
       },
       "dominant": "gas",
-      "clean": 0.177,
-      "demand_mw": 1767,
+      "clean": 0.184,
+      "demand_mw": 1909,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "BHBA": {
       "mix": {
-        "coal": 0.765,
-        "gas": 0.034,
+        "coal": 0.738,
+        "gas": 0.015,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0.002,
-        "solar": 0.025,
-        "wind": 0.174,
+        "solar": 0.04,
+        "wind": 0.205,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "coal",
-      "clean": 0.201,
-      "demand_mw": 934,
+      "clean": 0.247,
+      "demand_mw": 987,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "BPAT": {
       "mix": {
         "coal": 0,
-        "gas": 0.102,
-        "nuclear": 0.125,
+        "gas": 0.077,
+        "nuclear": 0.116,
         "oil": 0,
-        "hydro": 0.715,
-        "solar": 0.003,
-        "wind": 0.042,
+        "hydro": 0.593,
+        "solar": 0.004,
+        "wind": 0.197,
         "battery": 0,
         "geothermal": 0,
         "other": 0.013
       },
       "dominant": "hydro",
-      "clean": 0.885,
-      "demand_mw": 7939,
+      "clean": 0.91,
+      "demand_mw": 8576,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "CHPD": {
       "mix": {
@@ -143,75 +143,75 @@
         "gas": 0,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.998,
+        "hydro": 0.993,
         "solar": 0,
-        "wind": 0.002,
+        "wind": 0.007,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 291,
+      "demand_mw": 351,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "CISO": {
       "mix": {
         "coal": 0,
-        "gas": 0.331,
-        "nuclear": 0.107,
+        "gas": 0.29,
+        "nuclear": 0.098,
         "oil": 0.002,
-        "hydro": 0.059,
-        "solar": 0.214,
-        "wind": 0.172,
+        "hydro": 0.051,
+        "solar": 0.178,
+        "wind": 0.276,
         "battery": 0,
-        "geothermal": 0.032,
-        "other": 0.083
+        "geothermal": 0.03,
+        "other": 0.076
       },
       "dominant": "gas",
-      "clean": 0.584,
-      "demand_mw": 23070,
+      "clean": 0.633,
+      "demand_mw": 24768,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "CPLE": {
       "mix": {
-        "coal": 0.114,
-        "gas": 0.234,
-        "nuclear": 0.446,
+        "coal": 0.091,
+        "gas": 0.225,
+        "nuclear": 0.478,
         "oil": 0,
         "hydro": 0.007,
-        "solar": 0.077,
+        "solar": 0.081,
         "wind": 0,
         "battery": 0.001,
         "geothermal": 0,
-        "other": 0.121
+        "other": 0.117
       },
       "dominant": "nuclear",
-      "clean": 0.53,
-      "demand_mw": 7738,
+      "clean": 0.566,
+      "demand_mw": 7079,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "CPLW": {
       "mix": {
         "coal": 0,
-        "gas": 0.603,
+        "gas": 0.578,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.104,
-        "solar": 0.001,
+        "hydro": 0.136,
+        "solar": 0.002,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.291
+        "other": 0.284
       },
       "dominant": "gas",
-      "clean": 0.105,
-      "demand_mw": 656,
+      "clean": 0.138,
+      "demand_mw": 601,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "DEAA": {
       "mix": {
@@ -230,7 +230,7 @@
       "clean": 0,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "DOPD": {
       "mix": {
@@ -247,17 +247,17 @@
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 337,
+      "demand_mw": 363,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "DUK": {
       "mix": {
-        "coal": 0.217,
-        "gas": 0.211,
-        "nuclear": 0.497,
+        "coal": 0.207,
+        "gas": 0.21,
+        "nuclear": 0.524,
         "oil": 0,
-        "hydro": 0.058,
+        "hydro": 0.043,
         "solar": 0.016,
         "wind": 0,
         "battery": 0.001,
@@ -265,105 +265,105 @@
         "other": 0
       },
       "dominant": "nuclear",
-      "clean": 0.571,
-      "demand_mw": 12833,
+      "clean": 0.583,
+      "demand_mw": 11964,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "EPE": {
       "mix": {
         "coal": 0,
-        "gas": 0.67,
+        "gas": 0.708,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.33,
+        "solar": 0.292,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.33,
-      "demand_mw": 907,
+      "clean": 0.292,
+      "demand_mw": 905,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "ERCO": {
       "mix": {
-        "coal": 0.126,
-        "gas": 0.415,
+        "coal": 0.1,
+        "gas": 0.333,
         "nuclear": 0.1,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.115,
-        "wind": 0.218,
-        "battery": 0.025,
+        "solar": 0.096,
+        "wind": 0.361,
+        "battery": 0.009,
         "geothermal": 0,
         "other": 0
       },
-      "dominant": "gas",
-      "clean": 0.433,
-      "demand_mw": 47963,
+      "dominant": "wind",
+      "clean": 0.557,
+      "demand_mw": 48336,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "FMPP": {
       "mix": {
-        "coal": 0.228,
-        "gas": 0.647,
-        "nuclear": 0.078,
+        "coal": 0.286,
+        "gas": 0.622,
+        "nuclear": 0.077,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.041,
+        "solar": 0.009,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
         "other": 0.006
       },
       "dominant": "gas",
-      "clean": 0.119,
-      "demand_mw": 1647,
+      "clean": 0.086,
+      "demand_mw": 1671,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "FPC": {
       "mix": {
-        "coal": 0.133,
-        "gas": 0.775,
+        "coal": 0.116,
+        "gas": 0.825,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.006,
-        "solar": 0.074,
+        "hydro": 0.007,
+        "solar": 0.04,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
         "other": 0.012
       },
       "dominant": "gas",
-      "clean": 0.08,
-      "demand_mw": 5135,
+      "clean": 0.047,
+      "demand_mw": 5085,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "FPL": {
       "mix": {
         "coal": 0,
-        "gas": 0.597,
-        "nuclear": 0.277,
+        "gas": 0.653,
+        "nuclear": 0.269,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.088,
+        "solar": 0.047,
         "wind": 0,
         "battery": 0.003,
         "geothermal": 0,
-        "other": 0.035
+        "other": 0.029
       },
       "dominant": "gas",
-      "clean": 0.365,
-      "demand_mw": 12241,
+      "clean": 0.316,
+      "demand_mw": 12918,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "GCPD": {
       "mix": {
@@ -380,28 +380,28 @@
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 743,
+      "demand_mw": 770,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "GRID": {
       "mix": {
         "coal": 0,
-        "gas": 0.942,
+        "gas": 0.745,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.016,
-        "wind": 0.042,
+        "solar": 0.015,
+        "wind": 0.24,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.058,
+      "clean": 0.255,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "GVL": {
       "mix": {
@@ -418,9 +418,9 @@
       },
       "dominant": "gas",
       "clean": 0,
-      "demand_mw": 191,
+      "demand_mw": 189,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "GWA": {
       "mix": {
@@ -439,110 +439,110 @@
       "clean": 1,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "IID": {
       "mix": {
         "coal": 0,
-        "gas": 0.083,
+        "gas": 0.078,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.005,
-        "solar": 0.217,
+        "hydro": 0.007,
+        "solar": 0.191,
         "wind": 0,
-        "battery": 0.019,
-        "geothermal": 0.677,
+        "battery": 0.018,
+        "geothermal": 0.706,
         "other": 0
       },
       "dominant": "geothermal",
-      "clean": 0.899,
-      "demand_mw": 273,
+      "clean": 0.904,
+      "demand_mw": 286,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "IPCO": {
       "mix": {
         "coal": 0,
-        "gas": 0.398,
+        "gas": 0.383,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.339,
-        "solar": 0.024,
-        "wind": 0.199,
-        "battery": 0.008,
-        "geothermal": 0.022,
-        "other": 0.01
+        "hydro": 0.345,
+        "solar": 0.058,
+        "wind": 0.182,
+        "battery": 0.004,
+        "geothermal": 0.021,
+        "other": 0.008
       },
       "dominant": "gas",
-      "clean": 0.584,
-      "demand_mw": 1765,
+      "clean": 0.606,
+      "demand_mw": 2065,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "ISNE": {
       "mix": {
         "coal": 0,
-        "gas": 0.401,
-        "nuclear": 0.333,
+        "gas": 0.381,
+        "nuclear": 0.312,
         "oil": 0,
-        "hydro": 0.102,
-        "solar": 0.013,
-        "wind": 0.083,
+        "hydro": 0.099,
+        "solar": 0.01,
+        "wind": 0.135,
         "battery": 0.003,
         "geothermal": 0,
-        "other": 0.064
+        "other": 0.06
       },
       "dominant": "gas",
-      "clean": 0.531,
-      "demand_mw": 13234,
+      "clean": 0.556,
+      "demand_mw": 13026,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "JEA": {
       "mix": {
-        "coal": 0.558,
-        "gas": 0.362,
+        "coal": 0.59,
+        "gas": 0.379,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.057,
+        "solar": 0.024,
         "wind": 0,
-        "battery": 0.012,
+        "battery": 0,
         "geothermal": 0,
-        "other": 0.012
+        "other": 0.008
       },
       "dominant": "coal",
-      "clean": 0.057,
-      "demand_mw": 1479,
+      "clean": 0.024,
+      "demand_mw": 1394,
       "hours": 24,
-      "through": "2026-12-18T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "LDWP": {
       "mix": {
         "coal": 0,
-        "gas": 0.516,
+        "gas": 0.571,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.068,
-        "solar": 0.135,
-        "wind": 0.207,
+        "hydro": 0.041,
+        "solar": 0.115,
+        "wind": 0.198,
         "battery": 0,
         "geothermal": 0,
         "other": 0.074
       },
       "dominant": "gas",
-      "clean": 0.41,
-      "demand_mw": 2230,
+      "clean": 0.354,
+      "demand_mw": 2247,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "LGEE": {
       "mix": {
-        "coal": 0.807,
-        "gas": 0.188,
+        "coal": 0.79,
+        "gas": 0.196,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0,
+        "hydro": 0.009,
         "solar": 0.005,
         "wind": 0,
         "battery": 0,
@@ -550,257 +550,257 @@
         "other": 0
       },
       "dominant": "coal",
-      "clean": 0.005,
-      "demand_mw": 4086,
+      "clean": 0.014,
+      "demand_mw": 4066,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "MISO": {
       "mix": {
-        "coal": 0.228,
-        "gas": 0.402,
-        "nuclear": 0.145,
+        "coal": 0.204,
+        "gas": 0.369,
+        "nuclear": 0.14,
         "oil": 0,
-        "hydro": 0.012,
-        "solar": 0.046,
-        "wind": 0.159,
-        "battery": 0.001,
+        "hydro": 0.013,
+        "solar": 0.039,
+        "wind": 0.228,
+        "battery": 0,
         "geothermal": 0,
         "other": 0.007
       },
       "dominant": "gas",
-      "clean": 0.362,
-      "demand_mw": 73333,
+      "clean": 0.42,
+      "demand_mw": 74066,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "NEVP": {
       "mix": {
         "coal": 0.038,
-        "gas": 0.642,
+        "gas": 0.672,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.004,
-        "solar": 0.166,
-        "wind": 0.025,
-        "battery": 0.034,
+        "hydro": 0.003,
+        "solar": 0.139,
+        "wind": 0.01,
+        "battery": 0.028,
         "geothermal": 0,
-        "other": 0.092
+        "other": 0.11
       },
       "dominant": "gas",
-      "clean": 0.195,
-      "demand_mw": 4202,
+      "clean": 0.152,
+      "demand_mw": 4419,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "NWMT": {
       "mix": {
-        "coal": 0.579,
-        "gas": 0.079,
+        "coal": 0.452,
+        "gas": 0.04,
         "nuclear": 0,
-        "oil": 0.024,
-        "hydro": 0.154,
-        "solar": 0.004,
-        "wind": 0.16,
+        "oil": 0.02,
+        "hydro": 0.133,
+        "solar": 0.006,
+        "wind": 0.349,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "coal",
-      "clean": 0.318,
-      "demand_mw": 1437,
+      "clean": 0.488,
+      "demand_mw": 1497,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "NYIS": {
       "mix": {
         "coal": 0,
-        "gas": 0.469,
-        "nuclear": 0.234,
+        "gas": 0.423,
+        "nuclear": 0.224,
         "oil": 0,
-        "hydro": 0.202,
-        "solar": 0.005,
-        "wind": 0.078,
+        "hydro": 0.213,
+        "solar": 0.007,
+        "wind": 0.12,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.013
+        "other": 0.012
       },
       "dominant": "gas",
-      "clean": 0.519,
-      "demand_mw": 16127,
+      "clean": 0.564,
+      "demand_mw": 16453,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "PACE": {
       "mix": {
-        "coal": 0.272,
-        "gas": 0.176,
+        "coal": 0.238,
+        "gas": 0.187,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0.005,
-        "solar": 0.064,
-        "wind": 0.465,
+        "solar": 0.035,
+        "wind": 0.517,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.018
+        "other": 0.019
       },
       "dominant": "wind",
-      "clean": 0.534,
-      "demand_mw": 5524,
+      "clean": 0.557,
+      "demand_mw": 6022,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "PACW": {
       "mix": {
         "coal": 0,
-        "gas": 0.593,
+        "gas": 0.44,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.212,
-        "solar": 0.036,
-        "wind": 0.132,
+        "hydro": 0.106,
+        "solar": 0.02,
+        "wind": 0.414,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.028
+        "other": 0.02
       },
       "dominant": "gas",
-      "clean": 0.38,
-      "demand_mw": 2419,
+      "clean": 0.54,
+      "demand_mw": 2699,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "PGE": {
       "mix": {
         "coal": 0,
-        "gas": 0.846,
+        "gas": 0.757,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.143,
+        "hydro": 0.144,
         "solar": 0,
         "wind": 0,
-        "battery": 0.011,
+        "battery": 0.099,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.143,
-      "demand_mw": 2845,
+      "clean": 0.144,
+      "demand_mw": 2976,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "PJM": {
       "mix": {
-        "coal": 0.123,
-        "gas": 0.428,
-        "nuclear": 0.309,
-        "oil": 0.002,
-        "hydro": 0.019,
+        "coal": 0.125,
+        "gas": 0.43,
+        "nuclear": 0.317,
+        "oil": 0.003,
+        "hydro": 0.021,
         "solar": 0.026,
-        "wind": 0.064,
+        "wind": 0.048,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.03
+        "other": 0.031
       },
       "dominant": "gas",
-      "clean": 0.418,
-      "demand_mw": 95996,
+      "clean": 0.412,
+      "demand_mw": 97757,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "PNM": {
       "mix": {
-        "coal": 0.111,
-        "gas": 0.18,
+        "coal": 0.103,
+        "gas": 0.165,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0.006,
-        "solar": 0.187,
-        "wind": 0.428,
-        "battery": 0.084,
+        "solar": 0.171,
+        "wind": 0.51,
+        "battery": 0.041,
         "geothermal": 0.004,
         "other": 0
       },
       "dominant": "wind",
-      "clean": 0.625,
-      "demand_mw": 1682,
+      "clean": 0.691,
+      "demand_mw": 1739,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "PSCO": {
       "mix": {
-        "coal": 0.337,
-        "gas": 0.179,
+        "coal": 0.307,
+        "gas": 0.137,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0.002,
-        "solar": 0.056,
-        "wind": 0.379,
-        "battery": 0.046,
+        "solar": 0.03,
+        "wind": 0.505,
+        "battery": 0.019,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "wind",
-      "clean": 0.437,
-      "demand_mw": 5617,
+      "clean": 0.537,
+      "demand_mw": 5753,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "PSEI": {
       "mix": {
         "coal": 0,
-        "gas": 0.592,
+        "gas": 0.588,
         "nuclear": 0,
-        "oil": 0.001,
-        "hydro": 0.171,
-        "solar": 0,
-        "wind": 0.212,
+        "oil": 0,
+        "hydro": 0.15,
+        "solar": 0.001,
+        "wind": 0.239,
         "battery": 0,
         "geothermal": 0,
         "other": 0.022
       },
       "dominant": "gas",
-      "clean": 0.383,
-      "demand_mw": 2672,
+      "clean": 0.39,
+      "demand_mw": 3242,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "SC": {
       "mix": {
-        "coal": 0.699,
-        "gas": 0.202,
+        "coal": 0.634,
+        "gas": 0.254,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.032,
-        "solar": 0.045,
+        "hydro": 0.037,
+        "solar": 0.052,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.022
+        "other": 0.023
       },
       "dominant": "coal",
-      "clean": 0.077,
-      "demand_mw": 3585,
+      "clean": 0.089,
+      "demand_mw": 3404,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "SCEG": {
       "mix": {
-        "coal": 0.086,
-        "gas": 0.5,
-        "nuclear": 0.315,
+        "coal": 0.066,
+        "gas": 0.481,
+        "nuclear": 0.332,
         "oil": 0,
-        "hydro": 0.028,
-        "solar": 0.071,
+        "hydro": 0.048,
+        "solar": 0.074,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.414,
-      "demand_mw": 2879,
+      "clean": 0.454,
+      "demand_mw": 2795,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "SCL": {
       "mix": {
@@ -817,14 +817,14 @@
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 1223,
+      "demand_mw": 1301,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "SEC": {
       "mix": {
-        "coal": 0.303,
-        "gas": 0.697,
+        "coal": 0.301,
+        "gas": 0.699,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
@@ -836,9 +836,9 @@
       },
       "dominant": "gas",
       "clean": 0,
-      "demand_mw": 306,
+      "demand_mw": 292,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "SEPA": {
       "mix": {
@@ -857,7 +857,7 @@
       "clean": 1,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "SIKE": {
       "mix": {
@@ -876,26 +876,26 @@
       "clean": 0,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "SOCO": {
       "mix": {
-        "coal": 0.118,
-        "gas": 0.561,
-        "nuclear": 0.279,
+        "coal": 0.103,
+        "gas": 0.56,
+        "nuclear": 0.288,
         "oil": 0,
-        "hydro": 0.022,
-        "solar": 0.015,
+        "hydro": 0.023,
+        "solar": 0.02,
         "wind": 0,
-        "battery": 0.002,
+        "battery": 0.004,
         "geothermal": 0,
         "other": 0.002
       },
       "dominant": "gas",
-      "clean": 0.316,
-      "demand_mw": 27271,
+      "clean": 0.331,
+      "demand_mw": 27034,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "SPA": {
       "mix": {
@@ -912,131 +912,131 @@
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 11,
+      "demand_mw": 25,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "SRP": {
       "mix": {
-        "coal": 0.053,
-        "gas": 0.26,
-        "nuclear": 0.6,
+        "coal": 0.045,
+        "gas": 0.234,
+        "nuclear": 0.611,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.049,
-        "wind": 0.012,
-        "battery": 0.026,
+        "solar": 0.052,
+        "wind": 0.037,
+        "battery": 0.02,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "nuclear",
-      "clean": 0.661,
-      "demand_mw": 1663,
+      "clean": 0.7,
+      "demand_mw": 1552,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "SWPP": {
       "mix": {
-        "coal": 0.233,
-        "gas": 0.271,
-        "nuclear": 0.063,
+        "coal": 0.107,
+        "gas": 0.153,
+        "nuclear": 0.06,
         "oil": 0,
-        "hydro": 0.016,
-        "solar": 0.025,
-        "wind": 0.386,
-        "battery": 0.004,
+        "hydro": 0.019,
+        "solar": 0.016,
+        "wind": 0.643,
+        "battery": 0.001,
         "geothermal": 0,
-        "other": 0.002
+        "other": 0.001
       },
       "dominant": "wind",
-      "clean": 0.49,
-      "demand_mw": 31711,
+      "clean": 0.738,
+      "demand_mw": 31363,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "SWPW": {
       "mix": {
-        "coal": 0.297,
-        "gas": 0.183,
+        "coal": 0.252,
+        "gas": 0.161,
         "nuclear": 0,
-        "oil": 0.003,
+        "oil": 0,
         "hydro": 0.187,
         "solar": 0.11,
-        "wind": 0.212,
-        "battery": 0.005,
+        "wind": 0.265,
+        "battery": 0.008,
         "geothermal": 0,
-        "other": 0.004
+        "other": 0.017
       },
-      "dominant": "coal",
-      "clean": 0.509,
-      "demand_mw": 3021,
+      "dominant": "wind",
+      "clean": 0.562,
+      "demand_mw": 3080,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "TAL": {
       "mix": {
         "coal": 0,
-        "gas": 0.983,
+        "gas": 0.977,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.017,
+        "solar": 0.023,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.017,
-      "demand_mw": 299,
+      "clean": 0.023,
+      "demand_mw": 291,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "TEC": {
       "mix": {
         "coal": 0,
-        "gas": 0.878,
+        "gas": 0.952,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.101,
+        "solar": 0.019,
         "wind": 0,
         "battery": 0,
         "geothermal": 0,
-        "other": 0.021
+        "other": 0.029
       },
       "dominant": "gas",
-      "clean": 0.101,
-      "demand_mw": 1876,
+      "clean": 0.019,
+      "demand_mw": 1866,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     },
     "TEPC": {
       "mix": {
-        "coal": 0.162,
-        "gas": 0.662,
+        "coal": 0.203,
+        "gas": 0.527,
         "nuclear": 0,
         "oil": 0,
         "hydro": 0,
-        "solar": 0.08,
-        "wind": 0.054,
-        "battery": 0.042,
+        "solar": 0.092,
+        "wind": 0.127,
+        "battery": 0.051,
         "geothermal": 0,
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.134,
-      "demand_mw": 1495,
+      "clean": 0.219,
+      "demand_mw": 1448,
       "hours": 24,
-      "through": "2026-12-21T07:00:00.000Z"
+      "through": "2026-12-22T07:00:00.000Z"
     },
     "TIDC": {
       "mix": {
         "coal": 0,
-        "gas": 0.969,
+        "gas": 0.962,
         "nuclear": 0,
         "oil": 0,
-        "hydro": 0.031,
+        "hydro": 0.038,
         "solar": 0,
         "wind": 0,
         "battery": 0,
@@ -1044,10 +1044,10 @@
         "other": 0
       },
       "dominant": "gas",
-      "clean": 0.031,
-      "demand_mw": 275,
+      "clean": 0.038,
+      "demand_mw": 306,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "TPWR": {
       "mix": {
@@ -1064,17 +1064,17 @@
       },
       "dominant": "hydro",
       "clean": 1,
-      "demand_mw": 577,
+      "demand_mw": 658,
       "hours": 24,
-      "through": "2026-12-21T08:00:00.000Z"
+      "through": "2026-12-22T08:00:00.000Z"
     },
     "TVA": {
       "mix": {
-        "coal": 0.111,
-        "gas": 0.344,
-        "nuclear": 0.421,
+        "coal": 0.112,
+        "gas": 0.321,
+        "nuclear": 0.435,
         "oil": 0,
-        "hydro": 0.103,
+        "hydro": 0.111,
         "solar": 0.019,
         "wind": 0,
         "battery": 0,
@@ -1082,10 +1082,10 @@
         "other": 0.002
       },
       "dominant": "nuclear",
-      "clean": 0.543,
-      "demand_mw": 19477,
+      "clean": 0.565,
+      "demand_mw": 18982,
       "hours": 24,
-      "through": "2026-12-21T06:00:00.000Z"
+      "through": "2026-12-22T06:00:00.000Z"
     },
     "WALC": {
       "mix": {
@@ -1123,7 +1123,7 @@
       "clean": 1,
       "demand_mw": null,
       "hours": 24,
-      "through": "2026-12-21T05:00:00.000Z"
+      "through": "2026-12-22T05:00:00.000Z"
     }
   }
 }
