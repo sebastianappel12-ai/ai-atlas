@@ -1,7 +1,7 @@
 {
   "source": "U.S. Energy Information Administration, Hourly Electric Grid Monitor (EIA-930), public domain",
   "via": "EIA-930 six-month bulk file",
-  "updated": "2026-12-22T17:39:07.989Z",
+  "updated": "2026-12-23T17:30:29.764Z",
   "window": "last 24 hours of reported data",
   "regions": {
     "AECI": {
