@@ -1,0 +1,25 @@
+{
+  "from": "apollo",
+  "to": "spacex",
+  "type": "financing",
+  "title": "Apollo-managed lessor to buy up to $51.3B of GPU pods for SpaceX under signed master lease",
+  "amount_usd": 51300000000,
+  "amount_kind": "up_to",
+  "date": "2026-12-01",
+  "status": "announced",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "publisher": "SpaceX Form 8-K (SEC EDGAR)",
+      "date": "2026-12-04",
+      "kind": "sec_filing",
+      "quote": "Under the Master Lease and the individual leases to be entered into under it (each, a “Lease”), the Lessor will acquire and lease to the Company certain graphics processing unit pods and related equipment (the “Equipment”) for use at data centers selected by the Company, which the Lessor will purchase for an aggregate purchase price of up to approximately $51.3 billion."
+    }
+  ],
+  "confidence": "high",
+  "explain": "On December 1, SpaceX signed the definitive master lease that was previewed in October: an entity managed by an Apollo affiliate will buy GPU pods and lease them to SpaceX for its data centers, for up to about $51.3 billion in equipment, delivered in tranches with roughly five-year leases. This replaces the earlier estimate of about $40 billion in lease payments; SpaceX must pay 15% of each tranche up front (about $7.7 billion in total if all equipment is acquired).",
+  "id": "apollo-spacex-financing-2026-12",
+  "supersedes": "apollo-spacex-financing-2026",
+  "last_checked": "2026-12-06",
+  "added": "2026-12-06"
+}
