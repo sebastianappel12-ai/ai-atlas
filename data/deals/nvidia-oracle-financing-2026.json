@@ -1,0 +1,24 @@
+{
+  "from": "nvidia",
+  "to": "oracle",
+  "type": "financing",
+  "title": "Nvidia reportedly supplied Oracle's $15.7 billion equipment financing",
+  "amount_usd": 15700000000,
+  "amount_kind": "estimated",
+  "date": "2026-12-15",
+  "status": "announced",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html",
+      "date": "2026-12-15",
+      "quote": "Nvidia is the supplier behind a $15.7 billion financing facility that Oracle disclosed this week, Semafor ‌reported on Tuesday, a deal that would deepen the chipmaker's ‌role in funding the AI build-out it supplies.",
+      "kind": "news",
+      "publisher": "finance.yahoo.com"
+    }
+  ],
+  "confidence": "low",
+  "explain": "Oracle said on its earnings call that it has a $15.7 billion secured borrowing facility at a 5.5% fixed rate, repaid over five years and backed by the financed equipment. Semafor reported that Nvidia, the chip supplier, is the lender. Reuters could not independently verify this, and neither company has commented.",
+  "id": "nvidia-oracle-financing-2026",
+  "last_checked": "2026-12-17",
+  "added": "2026-12-17"
+}
